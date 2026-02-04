@@ -1,0 +1,38 @@
+﻿**********************
+Windows PowerShell 脚本开始
+开始时间: 20260201230406
+用户名: WIN-UCMR0VONNKT\Administrator
+RunAs 用户: WIN-UCMR0VONNKT\Administrator
+配置名称: 
+计算机: WIN-UCMR0VONNKT (Microsoft Windows NT 10.0.19045.0)
+主机应用程序: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -Command if((Get-ExecutionPolicy ) -ne 'AllSigned') { Set-ExecutionPolicy -Scope Process Bypass }; & 'E:\play\demo03\setup_llm_service.ps1'
+进程 ID: 3132
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+&#128220; 开始记录会话日志至: E:\play\demo03\logs\transcript_20260201_230406.log
+&#127942; 开始部署本地AI助手...
+&#128269; 检查系统依赖...
+&#128640; 启动Ollama服务 (端口: 11434)...
+&#9989; Ollama服务已启动 (PID: 1492, 端口: 11434)
+&#128260; 进行多阶段健康检查...
+&#128269; 第1/...
+ &#9989; 成功
+&#127760; 检查API功能...
+&#128269; 第1/...
+ &#9989; 成功
+&#9989; 所有健康检查通过!
+&#129513; 准备安装LLM模型...
+&#129504; 正在下载模型: llama3.2:1b...
+&#9989; 模型已存在: llama3.2:1b
+&#127881; 部署完成! 服务运行在 PID: 1492, 端口: 11434
+&#128214; 查看日志: E:\play\demo03\logs\transcript_*.log
+&#128172; 测试命令: ollama run llama3.2:1b
+&#128640; 启动Gradio界面...
+&#128221; 按Ctrl+C终止Gradio应用并停止Ollama服务...

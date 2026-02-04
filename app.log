@@ -1,0 +1,164 @@
+2026-02-01 23:26:13,855 - __main__ - CRITICAL - UI构建失败: Cannot call click outside of a gradio.Blocks context.
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 162, in build_ui
+    health_btn.click(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\events.py", line 498, in event_trigger
+    raise AttributeError(
+AttributeError: Cannot call click outside of a gradio.Blocks context.
+2026-02-01 23:26:13,856 - __main__ - CRITICAL - 应用启动失败: Cannot call click outside of a gradio.Blocks context.
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 231, in <module>
+    app = build_ui()
+          ^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 162, in build_ui
+    health_btn.click(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\events.py", line 498, in event_trigger
+    raise AttributeError(
+AttributeError: Cannot call click outside of a gradio.Blocks context.
+2026-02-01 23:26:15,939 - httpx - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-01 23:26:17,004 - httpx - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-01 23:34:18,213 - __main__ - CRITICAL - UI构建失败: Cannot call click outside of a gradio.Blocks context.
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 68, in build_ui
+    health_btn.click(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\events.py", line 498, in event_trigger
+    raise AttributeError(
+AttributeError: Cannot call click outside of a gradio.Blocks context.
+2026-02-01 23:34:18,228 - __main__ - CRITICAL - 应用启动失败: Cannot call click outside of a gradio.Blocks context.
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 128, in <module>
+    app = build_ui()
+          ^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 68, in build_ui
+    health_btn.click(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\events.py", line 498, in event_trigger
+    raise AttributeError(
+AttributeError: Cannot call click outside of a gradio.Blocks context.
+2026-02-01 23:34:18,732 - httpx - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-01 23:34:20,834 - httpx - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-03 22:03:55,616 - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-03 22:03:55,860 - CRITICAL - 应用崩溃: TextArea.__init__() got an unexpected keyword argument 'visible_lines'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 341, in main
+    ui_manager = UIManager(ollama_service, perf_monitor)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 203, in __init__
+    self.setup_ui()
+  File "E:\play\demo03\chat_interface.py", line 247, in setup_ui
+    status_display, log_box, user_input, submit_btn, clear_btn, stats_display = self.create_sidebar()
+                                                                                ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 211, in create_sidebar
+    log_box = SafeComponentFactory.create_textarea(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 129, in create_textarea
+    return gr.TextArea(**valid_params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\component_meta.py", line 167, in wrapper
+    return fn(self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+TypeError: TextArea.__init__() got an unexpected keyword argument 'visible_lines'
+2026-02-03 22:03:56,445 - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-03 22:03:57,033 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-03 22:12:38,519 - __main__ - CRITICAL - 组件初始化失败: Cannot call click outside of a gradio.Blocks context.
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 331, in initialize_components
+    self.bind_events()
+  File "E:\play\demo03\chat_interface.py", line 436, in bind_events
+    self.ui_components["submit_btn"].click(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\events.py", line 498, in event_trigger
+    raise AttributeError(
+AttributeError: Cannot call click outside of a gradio.Blocks context.
+2026-02-03 22:12:39,440 - httpx - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-03 22:12:39,680 - httpx - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-03 22:20:58,789 - __main__ - INFO - 启动安全AI助手...
+2026-02-03 22:20:58,889 - root - WARNING - 组件 'textarea' 不支持参数 'interactive'
+2026-02-03 22:20:58,891 - root - WARNING - 组件 'textarea' 不支持参数 'show_copy_button'
+2026-02-03 22:20:58,895 - root - WARNING - 组件 'textarea' 不支持参数 'elem_id'
+2026-02-03 22:20:58,896 - root - WARNING - 组件 'textarea' 不支持参数 'scale'
+2026-02-03 22:20:58,898 - root - WARNING - 组件 'textbox' 不支持参数 'lines'
+2026-02-03 22:20:58,899 - root - WARNING - 组件 'textbox' 不支持参数 'max_length'
+2026-02-03 22:20:58,901 - root - WARNING - 组件 'textbox' 不支持参数 'elem_id'
+2026-02-03 22:20:58,902 - root - WARNING - 组件 'textbox' 不支持参数 'scale'
+2026-02-03 22:20:58,911 - root - WARNING - 组件 'chatbot' 不支持参数 'height'
+2026-02-03 22:20:58,912 - root - WARNING - 组件 'chatbot' 不支持参数 'show_copy_button'
+2026-02-03 22:20:58,915 - root - WARNING - 组件 'chatbot' 不支持参数 'elem_id'
+2026-02-03 22:20:58,923 - root - WARNING - 组件 'chatbot' 不支持参数 'scale'
+2026-02-03 22:20:58,983 - __main__ - CRITICAL - 组件初始化失败: Cannot call click outside of a gradio.Blocks context.
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 205, in initialize_components
+    self.bind_events()
+  File "E:\play\demo03\chat_interface.py", line 302, in bind_events
+    self.ui_components["submit_btn"].click(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\events.py", line 498, in event_trigger
+    raise AttributeError(
+AttributeError: Cannot call click outside of a gradio.Blocks context.
+2026-02-03 22:20:58,984 - __main__ - CRITICAL - 应用程序启动失败: 组件初始化失败
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 383, in launch
+    raise RuntimeError("组件初始化失败")
+RuntimeError: 组件初始化失败
+2026-02-03 22:20:59,516 - httpx - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-03 22:21:00,147 - httpx - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-03 22:25:46,830 - __main__ - INFO - 启动安全AI助手...
+2026-02-03 22:25:46,932 - root - ERROR - 组件创建失败: maximum recursion depth exceeded
+2026-02-03 22:25:46,934 - root - WARNING - 组件 'textbox' 不支持参数 'lines'
+2026-02-03 22:25:46,934 - root - WARNING - 组件 'textbox' 不支持参数 'max_length'
+2026-02-03 22:25:46,936 - root - ERROR - 组件创建失败: maximum recursion depth exceeded
+2026-02-03 22:25:46,939 - root - ERROR - 组件创建失败: Button.__init__() got an unexpected keyword argument 'label'
+2026-02-03 22:25:46,940 - root - ERROR - 组件创建失败: Button.__init__() got an unexpected keyword argument 'label'
+2026-02-03 22:25:46,944 - root - ERROR - 组件创建失败: maximum recursion depth exceeded
+2026-02-03 22:25:46,947 - __main__ - CRITICAL - 组件初始化失败: maximum recursion depth exceeded
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 198, in initialize_components
+    with self.demo:
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\blocks.py", line 2089, in __exit__
+    self.config = self.get_config_file()
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\blocks.py", line 2061, in get_config_file
+    config.update(self.default_config.get_config())  # type: ignore
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\blocks.py", line 866, in get_config
+    config["layout"] = get_layout(root_block)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\blocks.py", line 859, in get_layout
+    children_layout.append(get_layout(child))
+                           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\blocks.py", line 859, in get_layout
+    children_layout.append(get_layout(child))
+                           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\blocks.py", line 859, in get_layout
+    children_layout.append(get_layout(child))
+                           ^^^^^^^^^^^^^^^^^
+  [Previous line repeated 990 more times]
+RecursionError: maximum recursion depth exceeded
+2026-02-03 22:25:47,007 - __main__ - CRITICAL - 应用程序启动失败: 组件初始化失败
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 390, in launch
+    raise RuntimeError("组件初始化失败")
+RuntimeError: 组件初始化失败
+2026-02-03 22:25:47,993 - httpx - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-03 22:25:49,328 - httpx - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-03 22:31:02,356 - __main__ - INFO - 启动安全AI助手...
+2026-02-03 22:31:02,529 - __main__ - CRITICAL - 组件初始化失败: Cannot call click outside of a gradio.Blocks context.
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 193, in initialize_components
+    self.bind_events()
+  File "E:\play\demo03\chat_interface.py", line 207, in bind_events
+    self.ui_components["submit_btn"].click(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\events.py", line 498, in event_trigger
+    raise AttributeError(
+AttributeError: Cannot call click outside of a gradio.Blocks context.
+2026-02-03 22:31:02,530 - __main__ - CRITICAL - 应用程序启动失败: 组件初始化失败
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 286, in launch
+    raise RuntimeError("组件初始化失败")
+RuntimeError: 组件初始化失败
+2026-02-03 22:31:03,127 - httpx - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-03 22:31:03,831 - httpx - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-03 22:37:35,202 - __main__ - INFO - 正在启动安全AI助手...
+2026-02-03 22:37:35,550 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-03 22:37:35,550 - __main__ - INFO - Ollama服务连接成功
+2026-02-03 22:37:35,714 - __main__ - CRITICAL - 事件绑定失败: Cannot call click outside of a gradio.Blocks context.
+2026-02-03 22:37:35,714 - __main__ - CRITICAL - 应用程序启动失败: Cannot call click outside of a gradio.Blocks context.
+2026-02-03 22:37:36,745 - httpx - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-03 22:37:36,990 - httpx - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"

@@ -1,0 +1,21 @@
+﻿**********************
+Windows PowerShell 脚本开始
+开始时间: 20260201224730
+用户名: WIN-UCMR0VONNKT\Administrator
+RunAs 用户: WIN-UCMR0VONNKT\Administrator
+配置名称: 
+计算机: WIN-UCMR0VONNKT (Microsoft Windows NT 10.0.19045.0)
+主机应用程序: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -Command if((Get-ExecutionPolicy ) -ne 'AllSigned') { Set-ExecutionPolicy -Scope Process Bypass }; & 'E:\play\demo03\setup_llm_service.ps1'
+进程 ID: 7392
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+&#128220; 开始记录会话日志至: E:\play\demo03\logs\transcript_20260201_224730.log
+&#127942; 开始部署本地AI助手...
+&#128269; 检查系统依赖...

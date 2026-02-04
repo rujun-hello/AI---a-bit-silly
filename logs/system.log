@@ -1,0 +1,1556 @@
+2026-02-01 22:49:43,605 - ERROR - 缺失依赖: [('status', ''), ('log_display', ''), ('user_input', ''), ('chatbot', '')]
+2026-02-01 22:49:43,605 - CRITICAL - UI构建失败: 组件依赖关系不完整
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 65, in create_robust_ui
+    raise ValueError("组件依赖关系不完整")
+ValueError: 组件依赖关系不完整
+2026-02-01 22:49:43,607 - CRITICAL - 应用崩溃: 组件依赖关系不完整
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 152, in main
+    demo = create_robust_ui()
+           ^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 65, in create_robust_ui
+    raise ValueError("组件依赖关系不完整")
+ValueError: 组件依赖关系不完整
+2026-02-01 22:54:42,006 - ERROR - 缺失依赖: [('examples', 'user_input')]
+2026-02-01 22:54:42,006 - CRITICAL - UI构建失败: 存在未满足的组件依赖
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 76, in create_robust_ui
+    raise ValueError("存在未满足的组件依赖")
+ValueError: 存在未满足的组件依赖
+2026-02-01 22:54:42,007 - CRITICAL - 应用崩溃: 存在未满足的组件依赖
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 166, in main
+    demo = create_robust_ui()
+           ^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 76, in create_robust_ui
+    raise ValueError("存在未满足的组件依赖")
+ValueError: 存在未满足的组件依赖
+2026-02-01 22:58:26,076 - DEBUG - Starting new HTTPS connection (1): api.gradio.app:443
+2026-02-01 22:58:26,080 - DEBUG - Starting new HTTPS connection (1): checkip.amazonaws.com:443
+2026-02-01 22:58:26,080 - CRITICAL - UI构建失败: create_examples() got an unexpected keyword argument 'elem_classes'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 106, in create_robust_ui
+    examples = builder.create_component('examples',
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 39, in create_component
+    instance = comp_type(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: create_examples() got an unexpected keyword argument 'elem_classes'
+2026-02-01 22:58:26,081 - CRITICAL - 应用崩溃: create_examples() got an unexpected keyword argument 'elem_classes'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 160, in main
+    demo = create_robust_ui()
+           ^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 106, in create_robust_ui
+    examples = builder.create_component('examples',
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 39, in create_component
+    instance = comp_type(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: create_examples() got an unexpected keyword argument 'elem_classes'
+2026-02-01 22:58:26,713 - DEBUG - https://checkip.amazonaws.com:443 "GET / HTTP/1.1" 200 15
+2026-02-01 22:58:26,723 - DEBUG - Starting new HTTPS connection (1): api.gradio.app:443
+2026-02-01 22:58:28,582 - DEBUG - https://api.gradio.app:443 "GET /pkg-version HTTP/1.1" 200 21
+2026-02-01 22:58:28,995 - DEBUG - https://api.gradio.app:443 "POST /gradio-initiated-analytics/ HTTP/1.1" 200 None
+2026-02-01 23:04:26,351 - DEBUG - Starting new HTTPS connection (1): api.gradio.app:443
+2026-02-01 23:04:26,351 - DEBUG - Starting new HTTPS connection (1): checkip.amazonaws.com:443
+2026-02-01 23:04:26,353 - DEBUG - Using proactor: IocpProactor
+2026-02-01 23:04:26,438 - INFO - UI构建成功
+2026-02-01 23:04:26,439 - INFO - 应用启动成功
+2026-02-01 23:04:26,499 - DEBUG - Using proactor: IocpProactor
+2026-02-01 23:04:26,534 - DEBUG - Starting new HTTP connection (1): localhost:7860
+2026-02-01 23:04:26,538 - DEBUG - http://localhost:7860 "GET /startup-events HTTP/1.1" 200 5
+2026-02-01 23:04:26,740 - DEBUG - Changing event name from creating-client-class.iot-data to creating-client-class.iot-data-plane
+2026-02-01 23:04:26,742 - DEBUG - Changing event name from before-call.apigateway to before-call.api-gateway
+2026-02-01 23:04:26,743 - DEBUG - Changing event name from request-created.machinelearning.Predict to request-created.machine-learning.Predict
+2026-02-01 23:04:26,748 - DEBUG - Changing event name from before-parameter-build.autoscaling.CreateLaunchConfiguration to before-parameter-build.auto-scaling.CreateLaunchConfiguration
+2026-02-01 23:04:26,748 - DEBUG - Changing event name from before-parameter-build.route53 to before-parameter-build.route-53
+2026-02-01 23:04:26,749 - DEBUG - Changing event name from request-created.cloudsearchdomain.Search to request-created.cloudsearch-domain.Search
+2026-02-01 23:04:26,750 - DEBUG - Changing event name from docs.*.autoscaling.CreateLaunchConfiguration.complete-section to docs.*.auto-scaling.CreateLaunchConfiguration.complete-section
+2026-02-01 23:04:26,752 - DEBUG - Changing event name from before-parameter-build.logs.CreateExportTask to before-parameter-build.cloudwatch-logs.CreateExportTask
+2026-02-01 23:04:26,752 - DEBUG - Changing event name from docs.*.logs.CreateExportTask.complete-section to docs.*.cloudwatch-logs.CreateExportTask.complete-section
+2026-02-01 23:04:26,753 - DEBUG - Changing event name from before-parameter-build.cloudsearchdomain.Search to before-parameter-build.cloudsearch-domain.Search
+2026-02-01 23:04:26,753 - DEBUG - Changing event name from docs.*.cloudsearchdomain.Search.complete-section to docs.*.cloudsearch-domain.Search.complete-section
+2026-02-01 23:04:26,755 - DEBUG - IMDS ENDPOINT: http://169.254.169.254/
+2026-02-01 23:04:26,757 - DEBUG - Looking for credentials via: env
+2026-02-01 23:04:26,757 - DEBUG - Looking for credentials via: assume-role
+2026-02-01 23:04:26,757 - DEBUG - Looking for credentials via: assume-role-with-web-identity
+2026-02-01 23:04:26,758 - DEBUG - Looking for credentials via: sso
+2026-02-01 23:04:26,758 - DEBUG - Looking for credentials via: shared-credentials-file
+2026-02-01 23:04:26,759 - DEBUG - Looking for credentials via: login
+2026-02-01 23:04:26,759 - DEBUG - Looking for credentials via: custom-process
+2026-02-01 23:04:26,760 - DEBUG - Looking for credentials via: config-file
+2026-02-01 23:04:26,760 - DEBUG - Looking for credentials via: ec2-credentials-file
+2026-02-01 23:04:26,760 - DEBUG - Looking for credentials via: boto-config
+2026-02-01 23:04:26,761 - DEBUG - Looking for credentials via: container-role
+2026-02-01 23:04:26,765 - DEBUG - Looking for credentials via: iam-role
+2026-02-01 23:04:26,766 - DEBUG - Starting new HTTP connection (1): 169.254.169.254:80
+2026-02-01 23:04:26,766 - DEBUG - Caught retryable HTTP exception while making metadata service request to http://169.254.169.254/latest/api/token: Could not connect to the endpoint URL: "http://169.254.169.254/latest/api/token"
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+OSError: [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\httpsession.py", line 465, in send
+    urllib_response = conn.urlopen(
+                      ^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\retry.py", line 465, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 493, in _make_request
+    conn.request(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\awsrequest.py", line 96, in request
+    rval = super().request(method, url, body, headers, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 500, in request
+    self.endheaders()
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 1298, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\awsrequest.py", line 123, in _send_output
+    self.send(msg)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\awsrequest.py", line 223, in send
+    return super().send(str)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 996, in send
+    self.connect()
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 331, in connect
+    self.sock = self._new_conn()
+                ^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 219, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: AWSHTTPConnection(host='169.254.169.254', port=80): Failed to establish a new connection: [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\utils.py", line 480, in _fetch_metadata_token
+    response = self._session.send(request.prepare())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\httpsession.py", line 494, in send
+    raise EndpointConnectionError(endpoint_url=request.url, error=e)
+botocore.exceptions.EndpointConnectionError: Could not connect to the endpoint URL: "http://169.254.169.254/latest/api/token"
+2026-02-01 23:04:26,940 - DEBUG - Starting new HTTP connection (2): 169.254.169.254:80
+2026-02-01 23:04:26,946 - DEBUG - Caught retryable HTTP exception while making metadata service request to http://169.254.169.254/latest/meta-data/iam/security-credentials/: Could not connect to the endpoint URL: "http://169.254.169.254/latest/meta-data/iam/security-credentials/"
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+OSError: [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\httpsession.py", line 465, in send
+    urllib_response = conn.urlopen(
+                      ^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\retry.py", line 465, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 493, in _make_request
+    conn.request(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\awsrequest.py", line 96, in request
+    rval = super().request(method, url, body, headers, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 500, in request
+    self.endheaders()
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 1298, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\awsrequest.py", line 123, in _send_output
+    self.send(msg)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\awsrequest.py", line 223, in send
+    return super().send(str)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 996, in send
+    self.connect()
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 331, in connect
+    self.sock = self._new_conn()
+                ^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 219, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: AWSHTTPConnection(host='169.254.169.254', port=80): Failed to establish a new connection: [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\utils.py", line 535, in _get_request
+    response = self._session.send(request.prepare())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\httpsession.py", line 494, in send
+    raise EndpointConnectionError(endpoint_url=request.url, error=e)
+botocore.exceptions.EndpointConnectionError: Could not connect to the endpoint URL: "http://169.254.169.254/latest/meta-data/iam/security-credentials/"
+2026-02-01 23:04:26,948 - DEBUG - Max number of attempts exceeded (1) when attempting to retrieve data from metadata service.
+2026-02-01 23:04:26,965 - DEBUG - Loading JSON file: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\data\endpoints.json
+2026-02-01 23:04:27,005 - DEBUG - Loading JSON file: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\data\sdk-default-configuration.json
+2026-02-01 23:04:27,006 - DEBUG - Event choose-service-name: calling handler <function handle_service_name_alias at 0x000001CC1781BE20>
+2026-02-01 23:04:27,007 - DEBUG - https://api.gradio.app:443 "GET /gradio-messaging/en HTTP/1.1" 200 3
+2026-02-01 23:04:27,200 - DEBUG - https://checkip.amazonaws.com:443 "GET / HTTP/1.1" 200 15
+2026-02-01 23:04:27,204 - DEBUG - Starting new HTTPS connection (1): api.gradio.app:443
+2026-02-01 23:04:27,395 - DEBUG - Loading JSON file: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\data\sts\2011-06-15\service-2.json.gz
+2026-02-01 23:04:27,506 - DEBUG - Loading JSON file: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\data\sts\2011-06-15\endpoint-rule-set-1.json.gz
+2026-02-01 23:04:27,519 - DEBUG - Loading JSON file: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\data\partitions.json
+2026-02-01 23:04:27,520 - DEBUG - Event creating-client-class.sts: calling handler <function add_generate_presigned_url at 0x000001CC17798FE0>
+2026-02-01 23:04:27,521 - DEBUG - Looking for endpoint for sts via: environment_service
+2026-02-01 23:04:27,521 - DEBUG - Looking for endpoint for sts via: environment_global
+2026-02-01 23:04:27,522 - DEBUG - Looking for endpoint for sts via: config_service
+2026-02-01 23:04:27,522 - DEBUG - Looking for endpoint for sts via: config_global
+2026-02-01 23:04:27,523 - DEBUG - No configured endpoint found.
+2026-02-01 23:04:27,525 - DEBUG - Setting sts timeout as (60, 60)
+2026-02-01 23:04:27,540 - DEBUG - Loading JSON file: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\botocore\data\_retry.json
+2026-02-01 23:04:27,541 - DEBUG - Registering retry handlers for service: sts
+2026-02-01 23:04:27,542 - DEBUG - Event before-parameter-build.sts.GetCallerIdentity: calling handler <function generate_idempotent_uuid at 0x000001CC17829E40>
+2026-02-01 23:04:27,545 - DEBUG - Event before-parameter-build.sts.GetCallerIdentity: calling handler <function _handle_request_validation_mode_member at 0x000001CC17848A40>
+2026-02-01 23:04:27,548 - DEBUG - Calling endpoint provider with parameters: {'Region': 'aws-global', 'UseDualStack': False, 'UseFIPS': False, 'UseGlobalEndpoint': False}
+2026-02-01 23:04:27,549 - DEBUG - Endpoint provider result: https://sts.amazonaws.com
+2026-02-01 23:04:27,552 - DEBUG - Selecting from endpoint provider's list of auth schemes: "sigv4". User selected auth scheme is: "None"
+2026-02-01 23:04:27,552 - DEBUG - Selected auth type "v4" as "v4" with signing context params: {'region': 'us-east-1', 'signing_name': 'sts'}
+2026-02-01 23:04:27,553 - DEBUG - Event before-call.sts.GetCallerIdentity: calling handler <function add_recursion_detection_header at 0x000001CC17828CC0>
+2026-02-01 23:04:27,553 - DEBUG - Event before-call.sts.GetCallerIdentity: calling handler <function inject_api_version_header_if_needed at 0x000001CC1782B920>
+2026-02-01 23:04:27,554 - DEBUG - Making request for OperationModel(name=GetCallerIdentity) with params: {'url_path': '/', 'query_string': '', 'method': 'POST', 'headers': {'Content-Type': 'application/x-www-form-urlencoded; charset=utf-8', 'User-Agent': 'Boto3/1.42.36 md/Botocore#1.42.36 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.11.9 md/pyimpl#CPython m/b,D,Z cfg/retry-mode#legacy Botocore/1.42.36'}, 'body': {'Action': 'GetCallerIdentity', 'Version': '2011-06-15'}, 'url': 'https://sts.amazonaws.com/', 'context': {'client_region': 'aws-global', 'client_config': <botocore.config.Config object at 0x000001CC161025D0>, 'has_streaming_input': False, 'auth_type': 'v4', 'unsigned_payload': None, 'auth_options': ['aws.auth#sigv4'], 'signing': {'region': 'us-east-1', 'signing_name': 'sts'}, 'endpoint_properties': {'authSchemes': [{'name': 'sigv4', 'signingName': 'sts', 'signingRegion': 'us-east-1'}]}}}
+2026-02-01 23:04:27,555 - DEBUG - Event request-created.sts.GetCallerIdentity: calling handler <bound method RequestSigner.handler of <botocore.signers.RequestSigner object at 0x000001CC17BF9E50>>
+2026-02-01 23:04:27,555 - DEBUG - Event choose-signer.sts.GetCallerIdentity: calling handler <function set_operation_specific_signer at 0x000001CC17829BC0>
+2026-02-01 23:04:27,557 - DEBUG - Starting new HTTP connection (1): localhost:7860
+2026-02-01 23:04:27,738 - DEBUG - http://localhost:7860 "HEAD / HTTP/1.1" 200 0
+2026-02-01 23:04:27,746 - DEBUG - Starting new HTTPS connection (1): api.gradio.app:443
+2026-02-01 23:04:28,741 - DEBUG - https://api.gradio.app:443 "POST /gradio-initiated-analytics/ HTTP/1.1" 200 None
+2026-02-01 23:04:28,968 - DEBUG - https://api.gradio.app:443 "GET /pkg-version HTTP/1.1" 200 21
+2026-02-01 23:04:28,972 - DEBUG - https://api.gradio.app:443 "POST /gradio-launched-telemetry/ HTTP/1.1" 200 None
+2026-02-01 23:09:23,739 - DEBUG - Using proactor: IocpProactor
+2026-02-01 23:09:23,819 - INFO - UI构建成功
+2026-02-01 23:09:23,819 - INFO - 应用启动成功
+2026-02-01 23:09:23,874 - DEBUG - Using proactor: IocpProactor
+2026-02-01 23:12:25,522 - DEBUG - Using proactor: IocpProactor
+2026-02-01 23:12:25,585 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-01 23:12:25,586 - DEBUG - send_request_headers.complete
+2026-02-01 23:12:25,587 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-01 23:12:25,593 - DEBUG - send_request_body.complete
+2026-02-01 23:12:25,593 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-01 23:12:25,735 - INFO - UI构建成功
+2026-02-01 23:12:25,739 - INFO - 应用启动成功
+2026-02-01 23:12:25,801 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sun, 01 Feb 2026 15:12:26 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'3'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-01 23:12:25,802 - INFO - HTTP Request: GET https://api.gradio.app/gradio-messaging/en "HTTP/1.1 200 OK"
+2026-02-01 23:12:25,803 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-01 23:12:25,807 - DEBUG - receive_response_body.complete
+2026-02-01 23:12:25,808 - DEBUG - response_closed.started
+2026-02-01 23:12:25,809 - DEBUG - response_closed.complete
+2026-02-01 23:12:25,809 - DEBUG - close.started
+2026-02-01 23:12:25,811 - DEBUG - close.complete
+2026-02-01 23:12:25,839 - DEBUG - Using proactor: IocpProactor
+2026-02-01 23:12:25,996 - DEBUG - connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+2026-02-01 23:12:25,997 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-01 23:12:26,083 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002848C230D90>
+2026-02-01 23:12:26,083 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002848BDB0C20> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-01 23:12:26,227 - DEBUG - connect_tcp.started host='localhost' port=7860 local_address=None timeout=None socket_options=None
+2026-02-01 23:12:26,228 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002848C231E10>
+2026-02-01 23:12:26,229 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-01 23:12:26,234 - DEBUG - send_request_headers.complete
+2026-02-01 23:12:26,235 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-01 23:12:26,235 - DEBUG - send_request_body.complete
+2026-02-01 23:12:26,236 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-01 23:12:26,237 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 01 Feb 2026 15:12:25 GMT'), (b'server', b'uvicorn'), (b'content-length', b'4'), (b'content-type', b'application/json')])
+2026-02-01 23:12:26,238 - INFO - HTTP Request: GET http://localhost:7860/startup-events "HTTP/1.1 200 OK"
+2026-02-01 23:12:26,238 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-01 23:12:26,239 - DEBUG - receive_response_body.complete
+2026-02-01 23:12:26,239 - DEBUG - response_closed.started
+2026-02-01 23:12:26,239 - DEBUG - response_closed.complete
+2026-02-01 23:12:26,240 - DEBUG - close.started
+2026-02-01 23:12:26,240 - DEBUG - close.complete
+2026-02-01 23:12:26,241 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002848B3B4750>
+2026-02-01 23:12:26,244 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002848BDB09E0> server_hostname='api.gradio.app' timeout=3
+2026-02-01 23:12:26,537 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002848C230D50>
+2026-02-01 23:12:26,537 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-01 23:12:26,539 - DEBUG - send_request_headers.complete
+2026-02-01 23:12:26,542 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-01 23:12:26,543 - DEBUG - send_request_body.complete
+2026-02-01 23:12:26,543 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-01 23:12:26,608 - DEBUG - connect_tcp.started host='localhost' port=7860 local_address=None timeout=3 socket_options=None
+2026-02-01 23:12:26,633 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002848DFAF0D0>
+2026-02-01 23:12:26,634 - DEBUG - send_request_headers.started request=<Request [b'HEAD']>
+2026-02-01 23:12:26,634 - DEBUG - send_request_headers.complete
+2026-02-01 23:12:26,635 - DEBUG - send_request_body.started request=<Request [b'HEAD']>
+2026-02-01 23:12:26,636 - DEBUG - send_request_body.complete
+2026-02-01 23:12:26,637 - DEBUG - receive_response_headers.started request=<Request [b'HEAD']>
+2026-02-01 23:12:26,643 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'', [(b'Date', b'Sun, 01 Feb 2026 15:12:27 GMT'), (b'Content-Type', b'text/plain;charset=UTF-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Server', b'nginx'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers')])
+2026-02-01 23:12:26,643 - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-01 23:12:26,643 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-01 23:12:26,645 - DEBUG - receive_response_body.complete
+2026-02-01 23:12:26,645 - DEBUG - response_closed.started
+2026-02-01 23:12:26,645 - DEBUG - response_closed.complete
+2026-02-01 23:12:26,646 - DEBUG - close.started
+2026-02-01 23:12:26,647 - DEBUG - close.complete
+2026-02-01 23:12:26,693 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002848C207090>
+2026-02-01 23:12:26,693 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-01 23:12:26,694 - DEBUG - send_request_headers.complete
+2026-02-01 23:12:26,695 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-01 23:12:26,700 - DEBUG - send_request_body.complete
+2026-02-01 23:12:26,700 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-01 23:12:26,796 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 01 Feb 2026 15:12:25 GMT'), (b'server', b'uvicorn'), (b'content-length', b'11420'), (b'content-type', b'text/html; charset=utf-8')])
+2026-02-01 23:12:26,797 - INFO - HTTP Request: HEAD http://localhost:7860/ "HTTP/1.1 200 OK"
+2026-02-01 23:12:26,798 - DEBUG - receive_response_body.started request=<Request [b'HEAD']>
+2026-02-01 23:12:26,798 - DEBUG - receive_response_body.complete
+2026-02-01 23:12:26,803 - DEBUG - response_closed.started
+2026-02-01 23:12:26,804 - DEBUG - response_closed.complete
+2026-02-01 23:12:26,804 - DEBUG - close.started
+2026-02-01 23:12:26,805 - DEBUG - close.complete
+2026-02-01 23:12:27,524 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sun, 01 Feb 2026 15:12:27 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'21'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-01 23:12:27,525 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-01 23:12:27,529 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-01 23:12:27,532 - DEBUG - receive_response_body.complete
+2026-02-01 23:12:27,536 - DEBUG - response_closed.started
+2026-02-01 23:12:27,537 - DEBUG - response_closed.complete
+2026-02-01 23:12:27,539 - DEBUG - close.started
+2026-02-01 23:12:27,540 - DEBUG - close.complete
+2026-02-01 23:14:22,502 - DEBUG - matplotlib data path: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-02-01 23:14:22,509 - DEBUG - CONFIGDIR=C:\Users\Administrator\.matplotlib
+2026-02-01 23:14:22,513 - DEBUG - interactive is False
+2026-02-01 23:14:22,514 - DEBUG - platform is win32
+2026-02-01 23:14:22,550 - DEBUG - CACHEDIR=C:\Users\Administrator\.matplotlib
+2026-02-01 23:14:22,552 - DEBUG - Using fontManager instance from C:\Users\Administrator\.matplotlib\fontlist-v390.json
+2026-02-01 23:14:23,016 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-01 23:14:23,017 - DEBUG - Loaded backend agg version v2.2.
+2026-02-01 23:14:23,019 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-01 23:15:19,245 - DEBUG - Loaded backend agg version v2.2.
+2026-02-01 23:19:57,075 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-01 23:36:58,699 - DEBUG - Using proactor: IocpProactor
+2026-02-01 23:36:58,891 - INFO - UI构建成功
+2026-02-01 23:36:58,896 - INFO - 应用启动成功
+2026-02-01 23:36:59,008 - DEBUG - Using proactor: IocpProactor
+2026-02-01 23:36:59,162 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-01 23:36:59,167 - DEBUG - connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+2026-02-01 23:36:59,305 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001DA1DA71390>
+2026-02-01 23:36:59,305 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001DA1E958B90> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-01 23:36:59,395 - DEBUG - connect_tcp.started host='localhost' port=7860 local_address=None timeout=None socket_options=None
+2026-02-01 23:36:59,396 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001DA1EDC8590>
+2026-02-01 23:36:59,396 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001DA1EDC9750>
+2026-02-01 23:36:59,400 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001DA1E958950> server_hostname='api.gradio.app' timeout=3
+2026-02-01 23:36:59,407 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-01 23:36:59,410 - DEBUG - send_request_headers.complete
+2026-02-01 23:36:59,410 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-01 23:36:59,410 - DEBUG - send_request_body.complete
+2026-02-01 23:36:59,411 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-01 23:36:59,431 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 01 Feb 2026 15:36:59 GMT'), (b'server', b'uvicorn'), (b'content-length', b'4'), (b'content-type', b'application/json')])
+2026-02-01 23:36:59,432 - INFO - HTTP Request: GET http://localhost:7860/startup-events "HTTP/1.1 200 OK"
+2026-02-01 23:36:59,432 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-01 23:36:59,433 - DEBUG - receive_response_body.complete
+2026-02-01 23:36:59,433 - DEBUG - response_closed.started
+2026-02-01 23:36:59,434 - DEBUG - response_closed.complete
+2026-02-01 23:36:59,435 - DEBUG - close.started
+2026-02-01 23:36:59,435 - DEBUG - close.complete
+2026-02-01 23:36:59,851 - DEBUG - connect_tcp.started host='localhost' port=7860 local_address=None timeout=3 socket_options=None
+2026-02-01 23:36:59,868 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001DA20B2B290>
+2026-02-01 23:36:59,868 - DEBUG - send_request_headers.started request=<Request [b'HEAD']>
+2026-02-01 23:36:59,869 - DEBUG - send_request_headers.complete
+2026-02-01 23:36:59,869 - DEBUG - send_request_body.started request=<Request [b'HEAD']>
+2026-02-01 23:36:59,871 - DEBUG - send_request_body.complete
+2026-02-01 23:36:59,872 - DEBUG - receive_response_headers.started request=<Request [b'HEAD']>
+2026-02-01 23:37:00,018 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Sun, 01 Feb 2026 15:36:59 GMT'), (b'server', b'uvicorn'), (b'content-length', b'11420'), (b'content-type', b'text/html; charset=utf-8')])
+2026-02-01 23:37:00,018 - INFO - HTTP Request: HEAD http://localhost:7860/ "HTTP/1.1 200 OK"
+2026-02-01 23:37:00,020 - DEBUG - receive_response_body.started request=<Request [b'HEAD']>
+2026-02-01 23:37:00,027 - DEBUG - receive_response_body.complete
+2026-02-01 23:37:00,027 - DEBUG - response_closed.started
+2026-02-01 23:37:00,028 - DEBUG - response_closed.complete
+2026-02-01 23:37:00,028 - DEBUG - close.started
+2026-02-01 23:37:00,029 - DEBUG - close.complete
+2026-02-01 23:37:00,346 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-01 23:37:00,460 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001DA20B2B050>
+2026-02-01 23:37:00,461 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001DA2021DB50> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-01 23:37:00,570 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001DA1EA9B750>
+2026-02-01 23:37:00,571 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-01 23:37:00,577 - DEBUG - send_request_headers.complete
+2026-02-01 23:37:00,577 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-01 23:37:00,584 - DEBUG - send_request_body.complete
+2026-02-01 23:37:00,585 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-01 23:37:00,716 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001DA1EDC8550>
+2026-02-01 23:37:00,717 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-01 23:37:00,729 - DEBUG - send_request_headers.complete
+2026-02-01 23:37:00,730 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-01 23:37:00,732 - DEBUG - send_request_body.complete
+2026-02-01 23:37:00,733 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-01 23:37:00,784 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'', [(b'Date', b'Sun, 01 Feb 2026 15:37:01 GMT'), (b'Content-Type', b'text/plain;charset=UTF-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Server', b'nginx'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers')])
+2026-02-01 23:37:00,785 - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-01 23:37:00,790 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-01 23:37:00,791 - DEBUG - receive_response_body.complete
+2026-02-01 23:37:00,798 - DEBUG - response_closed.started
+2026-02-01 23:37:00,799 - DEBUG - response_closed.complete
+2026-02-01 23:37:00,801 - DEBUG - close.started
+2026-02-01 23:37:00,802 - DEBUG - close.complete
+2026-02-01 23:37:00,945 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sun, 01 Feb 2026 15:37:01 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'21'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-01 23:37:00,947 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-01 23:37:00,951 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-01 23:37:00,952 - DEBUG - receive_response_body.complete
+2026-02-01 23:37:00,959 - DEBUG - response_closed.started
+2026-02-01 23:37:00,965 - DEBUG - response_closed.complete
+2026-02-01 23:37:00,974 - DEBUG - close.started
+2026-02-01 23:37:00,975 - DEBUG - close.complete
+2026-02-01 23:37:02,316 - DEBUG - start_tls.failed exception=ConnectTimeout(TimeoutError('_ssl.c:989: The handshake operation timed out'))
+2026-02-01 23:37:27,963 - DEBUG - matplotlib data path: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-02-01 23:37:27,982 - DEBUG - CONFIGDIR=C:\Users\Administrator\.matplotlib
+2026-02-01 23:37:27,984 - DEBUG - interactive is False
+2026-02-01 23:37:27,984 - DEBUG - platform is win32
+2026-02-01 23:37:28,018 - DEBUG - CACHEDIR=C:\Users\Administrator\.matplotlib
+2026-02-01 23:37:28,032 - DEBUG - Using fontManager instance from C:\Users\Administrator\.matplotlib\fontlist-v390.json
+2026-02-01 23:37:28,733 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-01 23:37:28,734 - DEBUG - Loaded backend agg version v2.2.
+2026-02-01 23:37:28,735 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-01 23:38:11,189 - DEBUG - Loaded backend agg version v2.2.
+2026-02-01 23:38:11,194 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:04:49,530 - DEBUG - Using proactor: IocpProactor
+2026-02-02 23:04:49,784 - INFO - UI构建成功
+2026-02-02 23:04:49,784 - INFO - 应用启动成功
+2026-02-02 23:04:49,937 - DEBUG - Using proactor: IocpProactor
+2026-02-02 23:04:50,008 - DEBUG - connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:04:50,021 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:04:50,133 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001E4C002E4D0>
+2026-02-02 23:04:50,133 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001E4BFBD0B90> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-02 23:04:50,246 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001E4BFD69410>
+2026-02-02 23:04:50,247 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:04:50,248 - DEBUG - send_request_headers.complete
+2026-02-02 23:04:50,248 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:04:50,248 - DEBUG - send_request_body.complete
+2026-02-02 23:04:50,249 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:04:50,254 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001E4C002F390>
+2026-02-02 23:04:50,254 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001E4BFBD0950> server_hostname='api.gradio.app' timeout=3
+2026-02-02 23:04:50,346 - DEBUG - connect_tcp.started host='localhost' port=7860 local_address=None timeout=None socket_options=None
+2026-02-02 23:04:50,347 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001E4C004D550>
+2026-02-02 23:04:50,347 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:04:50,349 - DEBUG - send_request_headers.complete
+2026-02-02 23:04:50,350 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:04:50,351 - DEBUG - send_request_body.complete
+2026-02-02 23:04:50,351 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:04:50,363 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'', [(b'Date', b'Mon, 02 Feb 2026 15:04:50 GMT'), (b'Content-Type', b'text/plain;charset=UTF-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Server', b'nginx'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers')])
+2026-02-02 23:04:50,363 - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-02 23:04:50,364 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:04:50,366 - DEBUG - receive_response_body.complete
+2026-02-02 23:04:50,366 - DEBUG - response_closed.started
+2026-02-02 23:04:50,367 - DEBUG - response_closed.complete
+2026-02-02 23:04:50,370 - DEBUG - close.started
+2026-02-02 23:04:50,371 - DEBUG - close.complete
+2026-02-02 23:04:50,382 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Mon, 02 Feb 2026 15:04:49 GMT'), (b'server', b'uvicorn'), (b'content-length', b'4'), (b'content-type', b'application/json')])
+2026-02-02 23:04:50,391 - INFO - HTTP Request: GET http://localhost:7860/startup-events "HTTP/1.1 200 OK"
+2026-02-02 23:04:50,392 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:04:50,405 - DEBUG - receive_response_body.complete
+2026-02-02 23:04:50,406 - DEBUG - response_closed.started
+2026-02-02 23:04:50,419 - DEBUG - response_closed.complete
+2026-02-02 23:04:50,421 - DEBUG - close.started
+2026-02-02 23:04:50,421 - DEBUG - close.complete
+2026-02-02 23:04:50,772 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001E4BFD69690>
+2026-02-02 23:04:50,773 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:04:50,774 - DEBUG - send_request_headers.complete
+2026-02-02 23:04:50,781 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:04:50,785 - DEBUG - send_request_body.complete
+2026-02-02 23:04:50,785 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:04:51,007 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 02 Feb 2026 15:04:50 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'21'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-02 23:04:51,008 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-02 23:04:51,009 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:04:51,011 - DEBUG - receive_response_body.complete
+2026-02-02 23:04:51,011 - DEBUG - response_closed.started
+2026-02-02 23:04:51,011 - DEBUG - response_closed.complete
+2026-02-02 23:04:51,012 - DEBUG - close.started
+2026-02-02 23:04:51,012 - DEBUG - close.complete
+2026-02-02 23:04:51,343 - DEBUG - connect_tcp.started host='localhost' port=7860 local_address=None timeout=3 socket_options=None
+2026-02-02 23:04:51,344 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001E4C1DCB590>
+2026-02-02 23:04:51,344 - DEBUG - send_request_headers.started request=<Request [b'HEAD']>
+2026-02-02 23:04:51,347 - DEBUG - send_request_headers.complete
+2026-02-02 23:04:51,348 - DEBUG - send_request_body.started request=<Request [b'HEAD']>
+2026-02-02 23:04:51,350 - DEBUG - send_request_body.complete
+2026-02-02 23:04:51,351 - DEBUG - receive_response_headers.started request=<Request [b'HEAD']>
+2026-02-02 23:04:51,518 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Mon, 02 Feb 2026 15:04:51 GMT'), (b'server', b'uvicorn'), (b'content-length', b'11421'), (b'content-type', b'text/html; charset=utf-8')])
+2026-02-02 23:04:51,519 - INFO - HTTP Request: HEAD http://localhost:7860/ "HTTP/1.1 200 OK"
+2026-02-02 23:04:51,521 - DEBUG - receive_response_body.started request=<Request [b'HEAD']>
+2026-02-02 23:04:51,521 - DEBUG - receive_response_body.complete
+2026-02-02 23:04:51,525 - DEBUG - response_closed.started
+2026-02-02 23:04:51,525 - DEBUG - response_closed.complete
+2026-02-02 23:04:51,535 - DEBUG - close.started
+2026-02-02 23:04:51,535 - DEBUG - close.complete
+2026-02-02 23:05:30,669 - DEBUG - matplotlib data path: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-02-02 23:05:30,691 - DEBUG - CONFIGDIR=C:\Users\Administrator\.matplotlib
+2026-02-02 23:05:30,693 - DEBUG - interactive is False
+2026-02-02 23:05:30,694 - DEBUG - platform is win32
+2026-02-02 23:05:30,755 - DEBUG - CACHEDIR=C:\Users\Administrator\.matplotlib
+2026-02-02 23:05:30,770 - DEBUG - Using fontManager instance from C:\Users\Administrator\.matplotlib\fontlist-v390.json
+2026-02-02 23:05:31,552 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:05:31,552 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:05:31,554 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:05:32,114 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:05:32,116 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:05:33,622 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:05:33,624 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:05:34,386 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:05:34,388 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:19:25,484 - DEBUG - connect_tcp.started host='localhost' port=11434 local_address=None timeout=None socket_options=None
+2026-02-02 23:19:27,526 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000022113839050>
+2026-02-02 23:19:27,527 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:19:27,528 - DEBUG - send_request_headers.complete
+2026-02-02 23:19:27,529 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:19:27,530 - DEBUG - send_request_body.complete
+2026-02-02 23:19:27,530 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:19:27,579 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Mon, 02 Feb 2026 15:19:27 GMT'), (b'Content-Length', b'337')])
+2026-02-02 23:19:27,579 - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-02 23:19:27,580 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:19:27,580 - DEBUG - receive_response_body.complete
+2026-02-02 23:19:27,581 - DEBUG - response_closed.started
+2026-02-02 23:19:27,581 - DEBUG - response_closed.complete
+2026-02-02 23:19:27,582 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-02 23:19:27,591 - DEBUG - Using proactor: IocpProactor
+2026-02-02 23:19:27,686 - CRITICAL - UI构建失败: Textbox.__init__() got an unexpected keyword argument 'height'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 133, in create_robust_ui
+    log_display = builder.create_component('log_display',
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 34, in create_component
+    instance = comp_type(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\component_meta.py", line 167, in wrapper
+    return fn(self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+TypeError: Textbox.__init__() got an unexpected keyword argument 'height'
+2026-02-02 23:19:27,707 - CRITICAL - 应用崩溃: Textbox.__init__() got an unexpected keyword argument 'height'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 300, in main
+    demo = create_robust_ui()
+           ^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 133, in create_robust_ui
+    log_display = builder.create_component('log_display',
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 34, in create_component
+    instance = comp_type(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\component_meta.py", line 167, in wrapper
+    return fn(self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+TypeError: Textbox.__init__() got an unexpected keyword argument 'height'
+2026-02-02 23:19:28,006 - DEBUG - connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:19:28,007 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:19:28,165 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000221148D3910>
+2026-02-02 23:19:28,166 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000221145E9640> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-02 23:19:28,246 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000022114691D50>
+2026-02-02 23:19:28,247 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000221145E90A0> server_hostname='api.gradio.app' timeout=3
+2026-02-02 23:19:28,265 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000022115903BD0>
+2026-02-02 23:19:28,266 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:19:28,267 - DEBUG - send_request_headers.complete
+2026-02-02 23:19:28,271 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:19:28,272 - DEBUG - send_request_body.complete
+2026-02-02 23:19:28,273 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:19:28,352 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'', [(b'Date', b'Mon, 02 Feb 2026 15:19:28 GMT'), (b'Content-Type', b'text/plain;charset=UTF-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Server', b'nginx'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers')])
+2026-02-02 23:19:28,353 - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-02 23:19:28,354 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:19:28,357 - DEBUG - receive_response_body.complete
+2026-02-02 23:19:28,358 - DEBUG - response_closed.started
+2026-02-02 23:19:28,358 - DEBUG - response_closed.complete
+2026-02-02 23:19:28,359 - DEBUG - close.started
+2026-02-02 23:19:28,359 - DEBUG - close.complete
+2026-02-02 23:19:28,668 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000221148DB610>
+2026-02-02 23:19:28,669 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:19:28,673 - DEBUG - send_request_headers.complete
+2026-02-02 23:19:28,675 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:19:28,676 - DEBUG - send_request_body.complete
+2026-02-02 23:19:28,677 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:19:28,881 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 02 Feb 2026 15:19:28 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'21'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-02 23:19:28,882 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-02 23:19:28,885 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:19:28,887 - DEBUG - receive_response_body.complete
+2026-02-02 23:19:28,888 - DEBUG - response_closed.started
+2026-02-02 23:19:28,889 - DEBUG - response_closed.complete
+2026-02-02 23:19:28,891 - DEBUG - close.started
+2026-02-02 23:19:28,892 - DEBUG - close.complete
+2026-02-02 23:20:10,361 - DEBUG - connect_tcp.started host='localhost' port=11434 local_address=None timeout=None socket_options=None
+2026-02-02 23:20:12,411 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002570279C590>
+2026-02-02 23:20:12,412 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:20:12,414 - DEBUG - send_request_headers.complete
+2026-02-02 23:20:12,414 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:20:12,416 - DEBUG - send_request_body.complete
+2026-02-02 23:20:12,417 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:20:12,421 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Mon, 02 Feb 2026 15:20:12 GMT'), (b'Content-Length', b'337')])
+2026-02-02 23:20:12,422 - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-02 23:20:12,422 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:20:12,423 - DEBUG - receive_response_body.complete
+2026-02-02 23:20:12,423 - DEBUG - response_closed.started
+2026-02-02 23:20:12,423 - DEBUG - response_closed.complete
+2026-02-02 23:20:12,424 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-02 23:20:12,433 - DEBUG - Using proactor: IocpProactor
+2026-02-02 23:20:12,554 - CRITICAL - UI构建失败: Textbox.__init__() got an unexpected keyword argument 'height'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 133, in create_robust_ui
+    log_display = builder.create_component('log_display',
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 34, in create_component
+    instance = comp_type(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\component_meta.py", line 167, in wrapper
+    return fn(self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+TypeError: Textbox.__init__() got an unexpected keyword argument 'height'
+2026-02-02 23:20:12,555 - CRITICAL - 应用崩溃: Textbox.__init__() got an unexpected keyword argument 'height'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 300, in main
+    demo = create_robust_ui()
+           ^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 133, in create_robust_ui
+    log_display = builder.create_component('log_display',
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 34, in create_component
+    instance = comp_type(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\component_meta.py", line 167, in wrapper
+    return fn(self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+TypeError: Textbox.__init__() got an unexpected keyword argument 'height'
+2026-02-02 23:20:12,919 - DEBUG - connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:20:12,921 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:20:13,071 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000025703BA8590>
+2026-02-02 23:20:13,071 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000025702859640> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-02 23:20:13,160 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000025703AC4AD0>
+2026-02-02 23:20:13,161 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:20:13,164 - DEBUG - send_request_headers.complete
+2026-02-02 23:20:13,164 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:20:13,171 - DEBUG - send_request_body.complete
+2026-02-02 23:20:13,171 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:20:13,262 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'', [(b'Date', b'Mon, 02 Feb 2026 15:20:13 GMT'), (b'Content-Type', b'text/plain;charset=UTF-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Server', b'nginx'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers')])
+2026-02-02 23:20:13,264 - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-02 23:20:13,267 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:20:13,268 - DEBUG - receive_response_body.complete
+2026-02-02 23:20:13,272 - DEBUG - response_closed.started
+2026-02-02 23:20:13,273 - DEBUG - response_closed.complete
+2026-02-02 23:20:13,280 - DEBUG - close.started
+2026-02-02 23:20:13,281 - DEBUG - close.complete
+2026-02-02 23:20:14,185 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000025703B02F90>
+2026-02-02 23:20:14,185 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000257028590A0> server_hostname='api.gradio.app' timeout=3
+2026-02-02 23:20:14,627 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000025703B2DED0>
+2026-02-02 23:20:14,628 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:20:14,632 - DEBUG - send_request_headers.complete
+2026-02-02 23:20:14,635 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:20:14,636 - DEBUG - send_request_body.complete
+2026-02-02 23:20:14,637 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:20:14,845 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 02 Feb 2026 15:20:14 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'21'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-02 23:20:14,846 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-02 23:20:14,849 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:20:14,864 - DEBUG - receive_response_body.complete
+2026-02-02 23:20:14,867 - DEBUG - response_closed.started
+2026-02-02 23:20:14,879 - DEBUG - response_closed.complete
+2026-02-02 23:20:14,882 - DEBUG - close.started
+2026-02-02 23:20:14,897 - DEBUG - close.complete
+2026-02-02 23:20:45,019 - DEBUG - connect_tcp.started host='localhost' port=11434 local_address=None timeout=None socket_options=None
+2026-02-02 23:20:47,054 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002623E991B50>
+2026-02-02 23:20:47,055 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:20:47,056 - DEBUG - send_request_headers.complete
+2026-02-02 23:20:47,057 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:20:47,058 - DEBUG - send_request_body.complete
+2026-02-02 23:20:47,058 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:20:47,061 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Mon, 02 Feb 2026 15:20:47 GMT'), (b'Content-Length', b'337')])
+2026-02-02 23:20:47,061 - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-02 23:20:47,062 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:20:47,063 - DEBUG - receive_response_body.complete
+2026-02-02 23:20:47,064 - DEBUG - response_closed.started
+2026-02-02 23:20:47,064 - DEBUG - response_closed.complete
+2026-02-02 23:20:47,065 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-02 23:20:47,082 - DEBUG - Using proactor: IocpProactor
+2026-02-02 23:20:47,196 - CRITICAL - UI构建失败: Textbox.__init__() got an unexpected keyword argument 'height'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 133, in create_robust_ui
+    log_display = builder.create_component('log_display',
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 34, in create_component
+    instance = comp_type(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\component_meta.py", line 167, in wrapper
+    return fn(self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+TypeError: Textbox.__init__() got an unexpected keyword argument 'height'
+2026-02-02 23:20:47,198 - CRITICAL - 应用崩溃: Textbox.__init__() got an unexpected keyword argument 'height'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 300, in main
+    demo = create_robust_ui()
+           ^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 133, in create_robust_ui
+    log_display = builder.create_component('log_display',
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 34, in create_component
+    instance = comp_type(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\component_meta.py", line 167, in wrapper
+    return fn(self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+TypeError: Textbox.__init__() got an unexpected keyword argument 'height'
+2026-02-02 23:20:47,530 - DEBUG - connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:20:47,531 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:20:47,756 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000262307D8D10>
+2026-02-02 23:20:47,756 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002623EB690A0> server_hostname='api.gradio.app' timeout=3
+2026-02-02 23:20:48,203 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002623FE857D0>
+2026-02-02 23:20:48,203 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:20:48,205 - DEBUG - send_request_headers.complete
+2026-02-02 23:20:48,205 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:20:48,207 - DEBUG - send_request_body.complete
+2026-02-02 23:20:48,208 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:20:48,421 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 02 Feb 2026 15:20:48 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'21'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-02 23:20:48,421 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-02 23:20:48,426 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:20:48,432 - DEBUG - receive_response_body.complete
+2026-02-02 23:20:48,432 - DEBUG - response_closed.started
+2026-02-02 23:20:48,434 - DEBUG - response_closed.complete
+2026-02-02 23:20:48,435 - DEBUG - close.started
+2026-02-02 23:20:48,436 - DEBUG - close.complete
+2026-02-02 23:20:48,621 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002623E84F350>
+2026-02-02 23:20:48,622 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002623EB69640> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-02 23:20:48,834 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000262307DA810>
+2026-02-02 23:20:48,835 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:20:48,840 - DEBUG - send_request_headers.complete
+2026-02-02 23:20:48,846 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:20:48,848 - DEBUG - send_request_body.complete
+2026-02-02 23:20:48,849 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:20:49,550 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'', [(b'Date', b'Mon, 02 Feb 2026 15:20:48 GMT'), (b'Content-Type', b'text/plain;charset=UTF-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Server', b'nginx'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers')])
+2026-02-02 23:20:49,551 - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-02 23:20:49,552 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:20:49,557 - DEBUG - receive_response_body.complete
+2026-02-02 23:20:49,564 - DEBUG - response_closed.started
+2026-02-02 23:20:49,565 - DEBUG - response_closed.complete
+2026-02-02 23:20:49,566 - DEBUG - close.started
+2026-02-02 23:20:49,568 - DEBUG - close.complete
+2026-02-02 23:21:32,413 - DEBUG - connect_tcp.started host='localhost' port=11434 local_address=None timeout=None socket_options=None
+2026-02-02 23:21:34,455 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001ED0663A250>
+2026-02-02 23:21:34,455 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:21:34,458 - DEBUG - send_request_headers.complete
+2026-02-02 23:21:34,458 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:21:34,460 - DEBUG - send_request_body.complete
+2026-02-02 23:21:34,460 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:21:34,462 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Mon, 02 Feb 2026 15:21:34 GMT'), (b'Content-Length', b'337')])
+2026-02-02 23:21:34,463 - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-02 23:21:34,464 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:21:34,465 - DEBUG - receive_response_body.complete
+2026-02-02 23:21:34,466 - DEBUG - response_closed.started
+2026-02-02 23:21:34,466 - DEBUG - response_closed.complete
+2026-02-02 23:21:34,468 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-02 23:21:34,490 - DEBUG - Using proactor: IocpProactor
+2026-02-02 23:21:34,624 - CRITICAL - UI构建失败: Textbox.__init__() got an unexpected keyword argument 'height'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 133, in create_robust_ui
+    log_display = builder.create_component('log_display',
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 34, in create_component
+    instance = comp_type(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\component_meta.py", line 167, in wrapper
+    return fn(self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+TypeError: Textbox.__init__() got an unexpected keyword argument 'height'
+2026-02-02 23:21:34,625 - CRITICAL - 应用崩溃: Textbox.__init__() got an unexpected keyword argument 'height'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 300, in main
+    demo = create_robust_ui()
+           ^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 133, in create_robust_ui
+    log_display = builder.create_component('log_display',
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 34, in create_component
+    instance = comp_type(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\component_meta.py", line 167, in wrapper
+    return fn(self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+TypeError: Textbox.__init__() got an unexpected keyword argument 'height'
+2026-02-02 23:21:34,959 - DEBUG - connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:21:34,967 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:21:35,066 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001ED087D8610>
+2026-02-02 23:21:35,067 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001ED074A9520> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-02 23:21:35,154 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001ED08733050>
+2026-02-02 23:21:35,155 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:21:35,159 - DEBUG - send_request_headers.complete
+2026-02-02 23:21:35,160 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:21:35,173 - DEBUG - send_request_body.complete
+2026-02-02 23:21:35,174 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:21:35,191 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001ED0875DE90>
+2026-02-02 23:21:35,204 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001ED074A90A0> server_hostname='api.gradio.app' timeout=3
+2026-02-02 23:21:35,234 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'', [(b'Date', b'Mon, 02 Feb 2026 15:21:35 GMT'), (b'Content-Type', b'text/plain;charset=UTF-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Server', b'nginx'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers')])
+2026-02-02 23:21:35,236 - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-02 23:21:35,237 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:21:35,240 - DEBUG - receive_response_body.complete
+2026-02-02 23:21:35,258 - DEBUG - response_closed.started
+2026-02-02 23:21:35,274 - DEBUG - response_closed.complete
+2026-02-02 23:21:35,277 - DEBUG - close.started
+2026-02-02 23:21:35,278 - DEBUG - close.complete
+2026-02-02 23:21:35,854 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001ED087BF8D0>
+2026-02-02 23:21:35,855 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:21:35,859 - DEBUG - send_request_headers.complete
+2026-02-02 23:21:35,862 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:21:35,863 - DEBUG - send_request_body.complete
+2026-02-02 23:21:35,863 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:21:36,074 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 02 Feb 2026 15:21:36 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'21'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-02 23:21:36,074 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-02 23:21:36,075 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:21:36,076 - DEBUG - receive_response_body.complete
+2026-02-02 23:21:36,079 - DEBUG - response_closed.started
+2026-02-02 23:21:36,079 - DEBUG - response_closed.complete
+2026-02-02 23:21:36,080 - DEBUG - close.started
+2026-02-02 23:21:36,080 - DEBUG - close.complete
+2026-02-02 23:25:08,112 - DEBUG - connect_tcp.started host='localhost' port=11434 local_address=None timeout=None socket_options=None
+2026-02-02 23:25:10,132 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000207E3052290>
+2026-02-02 23:25:10,133 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:25:10,137 - DEBUG - send_request_headers.complete
+2026-02-02 23:25:10,143 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:25:10,145 - DEBUG - send_request_body.complete
+2026-02-02 23:25:10,145 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:25:10,147 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Mon, 02 Feb 2026 15:25:10 GMT'), (b'Content-Length', b'337')])
+2026-02-02 23:25:10,155 - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-02 23:25:10,165 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:25:10,169 - DEBUG - receive_response_body.complete
+2026-02-02 23:25:10,178 - DEBUG - response_closed.started
+2026-02-02 23:25:10,182 - DEBUG - response_closed.complete
+2026-02-02 23:25:10,184 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-02 23:25:10,204 - DEBUG - Using proactor: IocpProactor
+2026-02-02 23:25:10,368 - CRITICAL - UI构建失败: Cannot call click outside of a gradio.Blocks context.
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 254, in create_robust_ui
+    submit_btn.click(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\events.py", line 498, in event_trigger
+    raise AttributeError(
+AttributeError: Cannot call click outside of a gradio.Blocks context.
+2026-02-02 23:25:10,390 - CRITICAL - 应用崩溃: Cannot call click outside of a gradio.Blocks context.
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 300, in main
+    demo = create_robust_ui()
+           ^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 254, in create_robust_ui
+    submit_btn.click(
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\events.py", line 498, in event_trigger
+    raise AttributeError(
+AttributeError: Cannot call click outside of a gradio.Blocks context.
+2026-02-02 23:25:10,634 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:25:10,635 - DEBUG - connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:25:10,731 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000207E445E650>
+2026-02-02 23:25:10,732 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000207E31AD640> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-02 23:25:10,833 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000207E441DF10>
+2026-02-02 23:25:10,834 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:25:10,838 - DEBUG - send_request_headers.complete
+2026-02-02 23:25:10,844 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:25:10,846 - DEBUG - send_request_body.complete
+2026-02-02 23:25:10,847 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:25:10,886 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000207E459BCD0>
+2026-02-02 23:25:10,887 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000207E31AD0A0> server_hostname='api.gradio.app' timeout=3
+2026-02-02 23:25:10,913 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'', [(b'Date', b'Mon, 02 Feb 2026 15:25:10 GMT'), (b'Content-Type', b'text/plain;charset=UTF-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Server', b'nginx'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers')])
+2026-02-02 23:25:10,915 - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-02 23:25:10,915 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:25:10,916 - DEBUG - receive_response_body.complete
+2026-02-02 23:25:10,917 - DEBUG - response_closed.started
+2026-02-02 23:25:10,929 - DEBUG - response_closed.complete
+2026-02-02 23:25:10,931 - DEBUG - close.started
+2026-02-02 23:25:10,932 - DEBUG - close.complete
+2026-02-02 23:25:11,979 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000207E441E210>
+2026-02-02 23:25:11,980 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:25:11,986 - DEBUG - send_request_headers.complete
+2026-02-02 23:25:11,992 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:25:11,994 - DEBUG - send_request_body.complete
+2026-02-02 23:25:11,995 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:25:12,222 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 02 Feb 2026 15:25:12 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'21'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-02 23:25:12,223 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-02 23:25:12,227 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:25:12,229 - DEBUG - receive_response_body.complete
+2026-02-02 23:25:12,235 - DEBUG - response_closed.started
+2026-02-02 23:25:12,237 - DEBUG - response_closed.complete
+2026-02-02 23:25:12,238 - DEBUG - close.started
+2026-02-02 23:25:12,240 - DEBUG - close.complete
+2026-02-02 23:28:39,726 - DEBUG - connect_tcp.started host='localhost' port=11434 local_address=None timeout=None socket_options=None
+2026-02-02 23:28:41,753 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000018334245790>
+2026-02-02 23:28:41,753 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:28:41,763 - DEBUG - send_request_headers.complete
+2026-02-02 23:28:41,765 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:28:41,766 - DEBUG - send_request_body.complete
+2026-02-02 23:28:41,775 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:28:41,777 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Mon, 02 Feb 2026 15:28:41 GMT'), (b'Content-Length', b'337')])
+2026-02-02 23:28:41,777 - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-02 23:28:41,778 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:28:41,778 - DEBUG - receive_response_body.complete
+2026-02-02 23:28:41,782 - DEBUG - response_closed.started
+2026-02-02 23:28:41,794 - DEBUG - response_closed.complete
+2026-02-02 23:28:41,795 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-02 23:28:41,804 - DEBUG - Using proactor: IocpProactor
+2026-02-02 23:28:42,024 - INFO - UI构建成功
+2026-02-02 23:28:42,026 - INFO - 应用启动成功
+2026-02-02 23:28:42,026 - CRITICAL - 应用崩溃: Blocks.launch() got an unexpected keyword argument 'enable_queue'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 307, in main
+    demo.launch(
+TypeError: Blocks.launch() got an unexpected keyword argument 'enable_queue'
+2026-02-02 23:28:42,232 - DEBUG - connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:28:42,234 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:28:42,536 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001833434DB90>
+2026-02-02 23:28:42,537 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000183351F90A0> server_hostname='api.gradio.app' timeout=3
+2026-02-02 23:28:43,320 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001833666A9D0>
+2026-02-02 23:28:43,320 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000183351F9640> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-02 23:28:43,380 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000018336669BD0>
+2026-02-02 23:28:43,381 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:28:43,392 - DEBUG - send_request_headers.complete
+2026-02-02 23:28:43,393 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:28:43,394 - DEBUG - send_request_body.complete
+2026-02-02 23:28:43,395 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:28:43,405 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001833666AAD0>
+2026-02-02 23:28:43,408 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:28:43,410 - DEBUG - send_request_headers.complete
+2026-02-02 23:28:43,411 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:28:43,412 - DEBUG - send_request_body.complete
+2026-02-02 23:28:43,412 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:28:43,483 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'', [(b'Date', b'Mon, 02 Feb 2026 15:28:43 GMT'), (b'Content-Type', b'text/plain;charset=UTF-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Server', b'nginx'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers')])
+2026-02-02 23:28:43,483 - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-02 23:28:43,485 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:28:43,491 - DEBUG - receive_response_body.complete
+2026-02-02 23:28:43,491 - DEBUG - response_closed.started
+2026-02-02 23:28:43,492 - DEBUG - response_closed.complete
+2026-02-02 23:28:43,493 - DEBUG - close.started
+2026-02-02 23:28:43,494 - DEBUG - close.complete
+2026-02-02 23:28:43,645 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 02 Feb 2026 15:28:43 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'21'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-02 23:28:43,646 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-02 23:28:43,647 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:28:43,648 - DEBUG - receive_response_body.complete
+2026-02-02 23:28:43,654 - DEBUG - response_closed.started
+2026-02-02 23:28:43,655 - DEBUG - response_closed.complete
+2026-02-02 23:28:43,655 - DEBUG - close.started
+2026-02-02 23:28:43,656 - DEBUG - close.complete
+2026-02-02 23:31:38,729 - DEBUG - connect_tcp.started host='localhost' port=11434 local_address=None timeout=None socket_options=None
+2026-02-02 23:31:40,778 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002D3D5B23510>
+2026-02-02 23:31:40,779 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:31:40,784 - DEBUG - send_request_headers.complete
+2026-02-02 23:31:40,788 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:31:40,791 - DEBUG - send_request_body.complete
+2026-02-02 23:31:40,791 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:31:40,800 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Mon, 02 Feb 2026 15:31:40 GMT'), (b'Content-Length', b'337')])
+2026-02-02 23:31:40,807 - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-02 23:31:40,812 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:31:40,813 - DEBUG - receive_response_body.complete
+2026-02-02 23:31:40,823 - DEBUG - response_closed.started
+2026-02-02 23:31:40,829 - DEBUG - response_closed.complete
+2026-02-02 23:31:40,839 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-02 23:31:40,875 - DEBUG - Using proactor: IocpProactor
+2026-02-02 23:31:41,029 - INFO - UI构建成功
+2026-02-02 23:31:41,029 - INFO - 应用启动成功
+2026-02-02 23:31:41,127 - DEBUG - Using proactor: IocpProactor
+2026-02-02 23:38:18,656 - DEBUG - connect_tcp.started host='localhost' port=11434 local_address=None timeout=None socket_options=None
+2026-02-02 23:38:20,684 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001A70F757450>
+2026-02-02 23:38:20,685 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:38:20,690 - DEBUG - send_request_headers.complete
+2026-02-02 23:38:20,696 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:38:20,697 - DEBUG - send_request_body.complete
+2026-02-02 23:38:20,704 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:38:20,706 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Mon, 02 Feb 2026 15:38:20 GMT'), (b'Content-Length', b'337')])
+2026-02-02 23:38:20,714 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:38:20,719 - DEBUG - receive_response_body.complete
+2026-02-02 23:38:20,720 - DEBUG - response_closed.started
+2026-02-02 23:38:20,727 - DEBUG - response_closed.complete
+2026-02-02 23:38:20,729 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-02 23:38:20,768 - DEBUG - Using proactor: IocpProactor
+2026-02-02 23:38:20,922 - INFO - UI构建成功
+2026-02-02 23:38:20,923 - INFO - 应用启动成功
+2026-02-02 23:38:20,924 - CRITICAL - 应用崩溃: Blocks.launch() got an unexpected keyword argument 'allow_websocket_origin'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 258, in main
+    app.launch(
+TypeError: Blocks.launch() got an unexpected keyword argument 'allow_websocket_origin'
+2026-02-02 23:41:09,189 - DEBUG - connect_tcp.started host='localhost' port=11434 local_address=None timeout=None socket_options=None
+2026-02-02 23:41:11,238 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000026794AC1890>
+2026-02-02 23:41:11,238 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:41:11,243 - DEBUG - send_request_headers.complete
+2026-02-02 23:41:11,249 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:41:11,251 - DEBUG - send_request_body.complete
+2026-02-02 23:41:11,252 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:41:11,258 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Mon, 02 Feb 2026 15:41:11 GMT'), (b'Content-Length', b'337')])
+2026-02-02 23:41:11,267 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:41:11,273 - DEBUG - receive_response_body.complete
+2026-02-02 23:41:11,273 - DEBUG - response_closed.started
+2026-02-02 23:41:11,280 - DEBUG - response_closed.complete
+2026-02-02 23:41:11,282 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-02 23:41:11,303 - DEBUG - Using proactor: IocpProactor
+2026-02-02 23:41:11,473 - INFO - UI构建成功
+2026-02-02 23:41:11,474 - INFO - 应用启动成功
+2026-02-02 23:41:11,475 - CRITICAL - 应用崩溃: Blocks.launch() got an unexpected keyword argument 'allow_websocket_origin'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 258, in main
+    app.launch(
+TypeError: Blocks.launch() got an unexpected keyword argument 'allow_websocket_origin'
+2026-02-02 23:41:11,755 - DEBUG - connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:41:11,759 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:41:11,849 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000026794706810>
+2026-02-02 23:41:11,850 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000026794A896D0> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-02 23:41:11,939 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000026795D93890>
+2026-02-02 23:41:11,940 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:41:11,953 - DEBUG - send_request_headers.complete
+2026-02-02 23:41:11,954 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:41:11,955 - DEBUG - send_request_body.complete
+2026-02-02 23:41:11,956 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:41:12,021 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000026795D92ED0>
+2026-02-02 23:41:12,021 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000026794A89400> server_hostname='api.gradio.app' timeout=3
+2026-02-02 23:41:12,031 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'', [(b'Date', b'Mon, 02 Feb 2026 15:41:12 GMT'), (b'Content-Type', b'text/plain;charset=UTF-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Server', b'nginx'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers')])
+2026-02-02 23:41:12,034 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:41:12,035 - DEBUG - receive_response_body.complete
+2026-02-02 23:41:12,036 - DEBUG - response_closed.started
+2026-02-02 23:41:12,049 - DEBUG - response_closed.complete
+2026-02-02 23:41:12,051 - DEBUG - close.started
+2026-02-02 23:41:12,059 - DEBUG - close.complete
+2026-02-02 23:41:12,571 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000026795E5D810>
+2026-02-02 23:41:12,572 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:41:12,576 - DEBUG - send_request_headers.complete
+2026-02-02 23:41:12,585 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:41:12,586 - DEBUG - send_request_body.complete
+2026-02-02 23:41:12,587 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:41:13,581 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 02 Feb 2026 15:41:12 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'21'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-02 23:41:13,582 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:41:13,585 - DEBUG - receive_response_body.complete
+2026-02-02 23:41:13,586 - DEBUG - response_closed.started
+2026-02-02 23:41:13,595 - DEBUG - response_closed.complete
+2026-02-02 23:41:13,597 - DEBUG - close.started
+2026-02-02 23:41:13,598 - DEBUG - close.complete
+2026-02-02 23:45:47,518 - DEBUG - connect_tcp.started host='localhost' port=11434 local_address=None timeout=None socket_options=None
+2026-02-02 23:45:49,539 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000227BBC37C10>
+2026-02-02 23:45:49,539 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:45:49,551 - DEBUG - send_request_headers.complete
+2026-02-02 23:45:49,552 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:45:49,553 - DEBUG - send_request_body.complete
+2026-02-02 23:45:49,559 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:45:49,568 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Mon, 02 Feb 2026 15:45:49 GMT'), (b'Content-Length', b'337')])
+2026-02-02 23:45:49,575 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:45:49,576 - DEBUG - receive_response_body.complete
+2026-02-02 23:45:49,585 - DEBUG - response_closed.started
+2026-02-02 23:45:49,590 - DEBUG - response_closed.complete
+2026-02-02 23:45:49,601 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-02 23:45:49,622 - DEBUG - Using proactor: IocpProactor
+2026-02-02 23:45:49,806 - INFO - UI构建成功
+2026-02-02 23:45:49,806 - INFO - 应用启动成功
+2026-02-02 23:45:49,895 - DEBUG - Using proactor: IocpProactor
+2026-02-02 23:45:50,123 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:45:50,125 - DEBUG - connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:45:50,260 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000227BDB23C10>
+2026-02-02 23:45:50,260 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000227BC5B1640> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-02 23:45:50,316 - DEBUG - connect_tcp.started host='localhost' port=7860 local_address=None timeout=None socket_options=None
+2026-02-02 23:45:50,317 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000227BDB3DE50>
+2026-02-02 23:45:50,319 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:45:50,319 - DEBUG - send_request_headers.complete
+2026-02-02 23:45:50,326 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:45:50,326 - DEBUG - send_request_body.complete
+2026-02-02 23:45:50,327 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:45:50,327 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Mon, 02 Feb 2026 15:45:49 GMT'), (b'server', b'uvicorn'), (b'content-length', b'4'), (b'content-type', b'application/json')])
+2026-02-02 23:45:50,329 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:45:50,329 - DEBUG - receive_response_body.complete
+2026-02-02 23:45:50,329 - DEBUG - response_closed.started
+2026-02-02 23:45:50,329 - DEBUG - response_closed.complete
+2026-02-02 23:45:50,331 - DEBUG - close.started
+2026-02-02 23:45:50,331 - DEBUG - close.complete
+2026-02-02 23:45:50,356 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000227BDB3CE50>
+2026-02-02 23:45:50,357 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:45:50,359 - DEBUG - send_request_headers.complete
+2026-02-02 23:45:50,367 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:45:50,368 - DEBUG - send_request_body.complete
+2026-02-02 23:45:50,368 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:45:50,383 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000227BDB3CC90>
+2026-02-02 23:45:50,383 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000227BC5B1370> server_hostname='api.gradio.app' timeout=3
+2026-02-02 23:45:50,708 - DEBUG - connect_tcp.started host='localhost' port=7860 local_address=None timeout=3 socket_options=None
+2026-02-02 23:45:50,731 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000227BC4204D0>
+2026-02-02 23:45:50,732 - DEBUG - send_request_headers.started request=<Request [b'HEAD']>
+2026-02-02 23:45:50,733 - DEBUG - send_request_headers.complete
+2026-02-02 23:45:50,733 - DEBUG - send_request_body.started request=<Request [b'HEAD']>
+2026-02-02 23:45:50,735 - DEBUG - send_request_body.complete
+2026-02-02 23:45:50,736 - DEBUG - receive_response_headers.started request=<Request [b'HEAD']>
+2026-02-02 23:45:50,883 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Mon, 02 Feb 2026 15:45:49 GMT'), (b'server', b'uvicorn'), (b'content-length', b'21754'), (b'content-type', b'text/html; charset=utf-8')])
+2026-02-02 23:45:50,885 - DEBUG - receive_response_body.started request=<Request [b'HEAD']>
+2026-02-02 23:45:50,886 - DEBUG - receive_response_body.complete
+2026-02-02 23:45:50,893 - DEBUG - response_closed.started
+2026-02-02 23:45:50,893 - DEBUG - response_closed.complete
+2026-02-02 23:45:50,894 - DEBUG - close.started
+2026-02-02 23:45:50,895 - DEBUG - close.complete
+2026-02-02 23:45:50,902 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000227BDC42710>
+2026-02-02 23:45:50,902 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:45:50,903 - DEBUG - send_request_headers.complete
+2026-02-02 23:45:50,913 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:45:50,913 - DEBUG - send_request_body.complete
+2026-02-02 23:45:50,914 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:45:51,161 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 02 Feb 2026 15:45:51 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'21'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-02 23:45:51,162 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:45:51,164 - DEBUG - receive_response_body.complete
+2026-02-02 23:45:51,164 - DEBUG - response_closed.started
+2026-02-02 23:45:51,171 - DEBUG - response_closed.complete
+2026-02-02 23:45:51,171 - DEBUG - close.started
+2026-02-02 23:45:51,175 - DEBUG - close.complete
+2026-02-02 23:45:51,226 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:45:51,230 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'', [(b'Date', b'Mon, 02 Feb 2026 15:45:50 GMT'), (b'Content-Type', b'text/plain;charset=UTF-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Server', b'nginx'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers')])
+2026-02-02 23:45:51,230 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:45:51,236 - DEBUG - receive_response_body.complete
+2026-02-02 23:45:51,237 - DEBUG - response_closed.started
+2026-02-02 23:45:51,237 - DEBUG - response_closed.complete
+2026-02-02 23:45:51,238 - DEBUG - close.started
+2026-02-02 23:45:51,239 - DEBUG - close.complete
+2026-02-02 23:45:51,312 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000227BE8EC490>
+2026-02-02 23:45:51,313 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000227BDB55490> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-02 23:45:51,410 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000227BE8EE590>
+2026-02-02 23:45:51,411 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:45:51,415 - DEBUG - send_request_headers.complete
+2026-02-02 23:45:51,422 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:45:51,425 - DEBUG - send_request_body.complete
+2026-02-02 23:45:51,426 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:45:51,967 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'', [(b'Date', b'Mon, 02 Feb 2026 15:45:51 GMT'), (b'Content-Type', b'text/plain;charset=UTF-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Server', b'nginx'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers')])
+2026-02-02 23:45:51,969 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:45:51,976 - DEBUG - receive_response_body.complete
+2026-02-02 23:45:51,980 - DEBUG - response_closed.started
+2026-02-02 23:45:51,982 - DEBUG - response_closed.complete
+2026-02-02 23:45:51,983 - DEBUG - close.started
+2026-02-02 23:45:51,985 - DEBUG - close.complete
+2026-02-02 23:47:21,460 - DEBUG - matplotlib data path: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-02-02 23:47:21,468 - DEBUG - CONFIGDIR=C:\Users\Administrator\.matplotlib
+2026-02-02 23:47:21,471 - DEBUG - interactive is False
+2026-02-02 23:47:21,472 - DEBUG - platform is win32
+2026-02-02 23:47:21,511 - DEBUG - CACHEDIR=C:\Users\Administrator\.matplotlib
+2026-02-02 23:47:21,513 - DEBUG - Using fontManager instance from C:\Users\Administrator\.matplotlib\fontlist-v390.json
+2026-02-02 23:47:21,957 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:47:21,958 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:47:21,962 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:47:33,951 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:47:33,953 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:47:35,603 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:47:35,606 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:47:51,412 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:47:51,415 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:47:51,963 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:47:51,966 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:47:52,306 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:47:52,313 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:47:52,525 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:47:52,527 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:47:52,760 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:47:52,762 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:47:52,993 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:47:52,995 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:48:00,880 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:48:00,894 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:49:11,939 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:52:06,992 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:52:07,057 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:52:07,059 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:55:35,854 - DEBUG - connect_tcp.started host='localhost' port=11434 local_address=None timeout=None socket_options=None
+2026-02-02 23:55:37,875 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002C2A1FCA810>
+2026-02-02 23:55:37,875 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:55:37,880 - DEBUG - send_request_headers.complete
+2026-02-02 23:55:37,886 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:55:37,888 - DEBUG - send_request_body.complete
+2026-02-02 23:55:37,889 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:55:37,895 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Mon, 02 Feb 2026 15:55:37 GMT'), (b'Content-Length', b'337')])
+2026-02-02 23:55:37,902 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:55:37,903 - DEBUG - receive_response_body.complete
+2026-02-02 23:55:37,905 - DEBUG - response_closed.started
+2026-02-02 23:55:37,917 - DEBUG - response_closed.complete
+2026-02-02 23:55:37,919 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-02 23:55:37,935 - DEBUG - Using proactor: IocpProactor
+2026-02-02 23:55:38,115 - INFO - UI构建成功
+2026-02-02 23:55:38,116 - INFO - 应用启动成功
+2026-02-02 23:55:38,205 - DEBUG - Using proactor: IocpProactor
+2026-02-02 23:55:38,418 - DEBUG - connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:55:38,428 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-02 23:55:38,528 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002C2A343C450>
+2026-02-02 23:55:38,529 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002C2A1EB5640> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-02 23:55:38,613 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002C297030BD0>
+2026-02-02 23:55:38,613 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:55:38,615 - DEBUG - send_request_headers.complete
+2026-02-02 23:55:38,615 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:55:38,622 - DEBUG - send_request_body.complete
+2026-02-02 23:55:38,622 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:55:38,651 - DEBUG - connect_tcp.started host='localhost' port=7860 local_address=None timeout=None socket_options=None
+2026-02-02 23:55:38,652 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002C2A343D610>
+2026-02-02 23:55:38,653 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:55:38,662 - DEBUG - send_request_headers.complete
+2026-02-02 23:55:38,662 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:55:38,663 - DEBUG - send_request_body.complete
+2026-02-02 23:55:38,666 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:55:38,666 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Mon, 02 Feb 2026 15:55:38 GMT'), (b'server', b'uvicorn'), (b'content-length', b'4'), (b'content-type', b'application/json')])
+2026-02-02 23:55:38,666 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:55:38,666 - DEBUG - receive_response_body.complete
+2026-02-02 23:55:38,666 - DEBUG - response_closed.started
+2026-02-02 23:55:38,667 - DEBUG - response_closed.complete
+2026-02-02 23:55:38,667 - DEBUG - close.started
+2026-02-02 23:55:38,668 - DEBUG - close.complete
+2026-02-02 23:55:38,689 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002C2A31B7B90>
+2026-02-02 23:55:38,689 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002C2A1EB5370> server_hostname='api.gradio.app' timeout=3
+2026-02-02 23:55:38,716 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'', [(b'Date', b'Mon, 02 Feb 2026 15:55:38 GMT'), (b'Content-Type', b'text/plain;charset=UTF-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Server', b'nginx'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers')])
+2026-02-02 23:55:38,717 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:55:38,717 - DEBUG - receive_response_body.complete
+2026-02-02 23:55:38,727 - DEBUG - response_closed.started
+2026-02-02 23:55:38,737 - DEBUG - response_closed.complete
+2026-02-02 23:55:38,737 - DEBUG - close.started
+2026-02-02 23:55:38,739 - DEBUG - close.complete
+2026-02-02 23:55:39,016 - DEBUG - connect_tcp.started host='localhost' port=7860 local_address=None timeout=3 socket_options=None
+2026-02-02 23:55:39,032 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002C2A36081D0>
+2026-02-02 23:55:39,033 - DEBUG - send_request_headers.started request=<Request [b'HEAD']>
+2026-02-02 23:55:39,034 - DEBUG - send_request_headers.complete
+2026-02-02 23:55:39,035 - DEBUG - send_request_body.started request=<Request [b'HEAD']>
+2026-02-02 23:55:39,035 - DEBUG - send_request_body.complete
+2026-02-02 23:55:39,037 - DEBUG - receive_response_headers.started request=<Request [b'HEAD']>
+2026-02-02 23:55:39,055 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Mon, 02 Feb 2026 15:55:38 GMT'), (b'server', b'uvicorn'), (b'content-length', b'21755'), (b'content-type', b'text/html; charset=utf-8')])
+2026-02-02 23:55:39,055 - DEBUG - receive_response_body.started request=<Request [b'HEAD']>
+2026-02-02 23:55:39,059 - DEBUG - receive_response_body.complete
+2026-02-02 23:55:39,060 - DEBUG - response_closed.started
+2026-02-02 23:55:39,061 - DEBUG - response_closed.complete
+2026-02-02 23:55:39,061 - DEBUG - close.started
+2026-02-02 23:55:39,062 - DEBUG - close.complete
+2026-02-02 23:55:39,211 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002C2A1EF96D0>
+2026-02-02 23:55:39,212 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-02 23:55:39,216 - DEBUG - send_request_headers.complete
+2026-02-02 23:55:39,223 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-02 23:55:39,225 - DEBUG - send_request_body.complete
+2026-02-02 23:55:39,226 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-02 23:55:39,476 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 02 Feb 2026 15:55:39 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'21'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-02 23:55:39,477 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-02 23:55:39,481 - DEBUG - receive_response_body.complete
+2026-02-02 23:55:39,482 - DEBUG - response_closed.started
+2026-02-02 23:55:39,489 - DEBUG - response_closed.complete
+2026-02-02 23:55:39,491 - DEBUG - close.started
+2026-02-02 23:55:39,492 - DEBUG - close.complete
+2026-02-02 23:56:03,770 - DEBUG - matplotlib data path: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-02-02 23:56:03,781 - DEBUG - CONFIGDIR=C:\Users\Administrator\.matplotlib
+2026-02-02 23:56:03,785 - DEBUG - interactive is False
+2026-02-02 23:56:03,785 - DEBUG - platform is win32
+2026-02-02 23:56:03,823 - DEBUG - CACHEDIR=C:\Users\Administrator\.matplotlib
+2026-02-02 23:56:03,826 - DEBUG - Using fontManager instance from C:\Users\Administrator\.matplotlib\fontlist-v390.json
+2026-02-02 23:56:04,198 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:56:04,198 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:56:04,209 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:58:38,369 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:58:38,371 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:58:50,213 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:58:50,215 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:58:51,629 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:58:51,630 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:59:15,475 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:59:15,478 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:59:16,037 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:59:16,039 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:59:16,320 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:59:16,321 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:59:16,471 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:59:16,476 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:59:16,710 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:59:16,711 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:59:16,942 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:59:16,945 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:59:17,599 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:59:17,602 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:59:18,237 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:59:18,238 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:59:22,307 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:59:22,316 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-02 23:59:37,790 - DEBUG - Loaded backend agg version v2.2.
+2026-02-02 23:59:37,801 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-03 00:00:23,113 - DEBUG - Loaded backend agg version v2.2.
+2026-02-03 00:00:23,122 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-03 00:00:24,703 - DEBUG - Loaded backend agg version v2.2.
+2026-02-03 00:00:24,707 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-03 00:00:25,255 - DEBUG - Loaded backend agg version v2.2.
+2026-02-03 00:00:25,257 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-03 00:00:25,644 - DEBUG - Loaded backend agg version v2.2.
+2026-02-03 00:00:25,646 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-03 00:00:26,054 - DEBUG - Loaded backend agg version v2.2.
+2026-02-03 00:00:26,055 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-03 00:00:51,386 - DEBUG - Loaded backend agg version v2.2.
+2026-02-03 00:00:51,389 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-03 00:01:02,235 - DEBUG - Loaded backend agg version v2.2.
+2026-02-03 00:01:02,237 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-03 00:01:17,209 - DEBUG - Loaded backend agg version v2.2.
+2026-02-03 00:01:17,211 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-03 00:01:17,725 - DEBUG - Loaded backend agg version v2.2.
+2026-02-03 00:01:17,729 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-03 00:01:17,943 - DEBUG - Loaded backend agg version v2.2.
+2026-02-03 00:01:17,946 - DEBUG - Loaded backend tkagg version 8.6.
+2026-02-03 00:11:25,795 - DEBUG - connect_tcp.started host='localhost' port=11434 local_address=None timeout=None socket_options=None
+2026-02-03 00:11:27,859 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000025C6E549410>
+2026-02-03 00:11:27,859 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-03 00:11:27,860 - DEBUG - send_request_headers.complete
+2026-02-03 00:11:27,860 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-03 00:11:27,860 - DEBUG - send_request_body.complete
+2026-02-03 00:11:27,861 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-03 00:11:27,864 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Mon, 02 Feb 2026 16:11:27 GMT'), (b'Content-Length', b'337')])
+2026-02-03 00:11:27,864 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-03 00:11:27,864 - DEBUG - receive_response_body.complete
+2026-02-03 00:11:27,865 - DEBUG - response_closed.started
+2026-02-03 00:11:27,865 - DEBUG - response_closed.complete
+2026-02-03 00:11:27,866 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-03 00:11:27,871 - DEBUG - Using proactor: IocpProactor
+2026-02-03 00:11:28,059 - INFO - UI构建成功
+2026-02-03 00:11:28,059 - INFO - 应用启动成功
+2026-02-03 00:11:28,061 - CRITICAL - 应用崩溃: Blocks.queue() got an unexpected keyword argument 'default_enabled'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 229, in main
+    app.queue(default_enabled=True).launch(
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Blocks.queue() got an unexpected keyword argument 'default_enabled'
+2026-02-03 00:11:28,287 - DEBUG - connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+2026-02-03 00:11:28,293 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-03 00:11:28,427 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000025C6FE6DAD0>
+2026-02-03 00:11:28,428 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000025C6EA9D5B0> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-03 00:11:28,613 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000025C6FCE8550>
+2026-02-03 00:11:28,614 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000025C6EA9D2E0> server_hostname='api.gradio.app' timeout=3
+2026-02-03 00:11:28,935 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000025C6FCDF490>
+2026-02-03 00:11:28,935 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-03 00:11:28,937 - DEBUG - send_request_headers.complete
+2026-02-03 00:11:28,944 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-03 00:11:28,945 - DEBUG - send_request_body.complete
+2026-02-03 00:11:28,945 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-03 00:11:29,014 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'', [(b'Date', b'Mon, 02 Feb 2026 16:11:29 GMT'), (b'Content-Type', b'text/plain;charset=UTF-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Server', b'nginx'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers')])
+2026-02-03 00:11:29,015 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-03 00:11:29,019 - DEBUG - receive_response_body.complete
+2026-02-03 00:11:29,022 - DEBUG - response_closed.started
+2026-02-03 00:11:29,023 - DEBUG - response_closed.complete
+2026-02-03 00:11:29,028 - DEBUG - close.started
+2026-02-03 00:11:29,030 - DEBUG - close.complete
+2026-02-03 00:11:29,144 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000025C6EBB13D0>
+2026-02-03 00:11:29,145 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-03 00:11:29,151 - DEBUG - send_request_headers.complete
+2026-02-03 00:11:29,157 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-03 00:11:29,159 - DEBUG - send_request_body.complete
+2026-02-03 00:11:29,160 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-03 00:11:29,382 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 02 Feb 2026 16:11:29 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'21'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-03 00:11:29,382 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-03 00:11:29,384 - DEBUG - receive_response_body.complete
+2026-02-03 00:11:29,391 - DEBUG - response_closed.started
+2026-02-03 00:11:29,391 - DEBUG - response_closed.complete
+2026-02-03 00:11:29,393 - DEBUG - close.started
+2026-02-03 00:11:29,393 - DEBUG - close.complete
+2026-02-03 00:15:04,428 - DEBUG - connect_tcp.started host='localhost' port=11434 local_address=None timeout=None socket_options=None
+2026-02-03 00:15:06,448 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002302C327110>
+2026-02-03 00:15:06,449 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-03 00:15:06,451 - DEBUG - send_request_headers.complete
+2026-02-03 00:15:06,457 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-03 00:15:06,458 - DEBUG - send_request_body.complete
+2026-02-03 00:15:06,458 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-03 00:15:06,459 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Mon, 02 Feb 2026 16:15:06 GMT'), (b'Content-Length', b'337')])
+2026-02-03 00:15:06,460 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-03 00:15:06,460 - DEBUG - receive_response_body.complete
+2026-02-03 00:15:06,461 - DEBUG - response_closed.started
+2026-02-03 00:15:06,461 - DEBUG - response_closed.complete
+2026-02-03 00:15:06,462 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-03 00:15:06,474 - DEBUG - Using proactor: IocpProactor
+2026-02-03 00:15:06,625 - INFO - UI构建成功
+2026-02-03 00:15:06,625 - INFO - 应用启动成功
+2026-02-03 00:15:06,627 - CRITICAL - 应用崩溃: Blocks.launch() got an unexpected keyword argument 'enable_queue'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 199, in main
+    app.launch(
+TypeError: Blocks.launch() got an unexpected keyword argument 'enable_queue'
+2026-02-03 00:15:06,888 - DEBUG - connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+2026-02-03 00:15:06,888 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-03 00:15:06,966 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000023030B2E390>
+2026-02-03 00:15:06,967 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002302F739520> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-03 00:15:07,057 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002302F1D7410>
+2026-02-03 00:15:07,057 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-03 00:15:07,062 - DEBUG - send_request_headers.complete
+2026-02-03 00:15:07,068 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-03 00:15:07,070 - DEBUG - send_request_body.complete
+2026-02-03 00:15:07,070 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-03 00:15:07,168 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000023030B2D610>
+2026-02-03 00:15:07,170 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002302F739250> server_hostname='api.gradio.app' timeout=3
+2026-02-03 00:15:07,184 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'', [(b'Date', b'Mon, 02 Feb 2026 16:15:07 GMT'), (b'Content-Type', b'text/plain;charset=UTF-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Server', b'nginx'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers')])
+2026-02-03 00:15:07,189 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-03 00:15:07,190 - DEBUG - receive_response_body.complete
+2026-02-03 00:15:07,198 - DEBUG - response_closed.started
+2026-02-03 00:15:07,199 - DEBUG - response_closed.complete
+2026-02-03 00:15:07,208 - DEBUG - close.started
+2026-02-03 00:15:07,214 - DEBUG - close.complete
+2026-02-03 00:15:07,655 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000023030A7DB90>
+2026-02-03 00:15:07,656 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-03 00:15:07,660 - DEBUG - send_request_headers.complete
+2026-02-03 00:15:07,667 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-03 00:15:07,668 - DEBUG - send_request_body.complete
+2026-02-03 00:15:07,669 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-03 00:15:07,908 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 02 Feb 2026 16:15:07 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'21'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-03 00:15:07,909 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-03 00:15:07,913 - DEBUG - receive_response_body.complete
+2026-02-03 00:15:07,920 - DEBUG - response_closed.started
+2026-02-03 00:15:07,922 - DEBUG - response_closed.complete
+2026-02-03 00:15:07,923 - DEBUG - close.started
+2026-02-03 00:15:07,924 - DEBUG - close.complete
+2026-02-03 00:19:02,639 - DEBUG - connect_tcp.started host='localhost' port=11434 local_address=None timeout=None socket_options=None
+2026-02-03 00:19:04,666 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000021F50249550>
+2026-02-03 00:19:04,667 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-03 00:19:04,672 - DEBUG - send_request_headers.complete
+2026-02-03 00:19:04,678 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-03 00:19:04,679 - DEBUG - send_request_body.complete
+2026-02-03 00:19:04,682 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-03 00:19:04,689 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Mon, 02 Feb 2026 16:19:04 GMT'), (b'Content-Length', b'337')])
+2026-02-03 00:19:04,697 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-03 00:19:04,704 - DEBUG - receive_response_body.complete
+2026-02-03 00:19:04,705 - DEBUG - response_closed.started
+2026-02-03 00:19:04,713 - DEBUG - response_closed.complete
+2026-02-03 00:19:04,716 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-03 00:19:04,722 - CRITICAL - 应用崩溃: BlockContext.__init__() got an unexpected keyword argument 'enable_queue'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 196, in main
+    app = create_ui()
+          ^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 64, in create_ui
+    with gr.Blocks(
+         ^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\blocks.py", line 1034, in __init__
+    super().__init__(render=False, **kwargs)
+TypeError: BlockContext.__init__() got an unexpected keyword argument 'enable_queue'
+2026-02-03 00:19:05,092 - DEBUG - connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+2026-02-03 00:19:05,350 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000021F502A5E10>
+2026-02-03 00:19:05,350 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000021F5029DBE0> server_hostname='api.gradio.app' timeout=3
+2026-02-03 00:19:05,859 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000021F4F247390>
+2026-02-03 00:19:05,860 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-03 00:19:05,864 - DEBUG - send_request_headers.complete
+2026-02-03 00:19:05,871 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-03 00:19:05,873 - DEBUG - send_request_body.complete
+2026-02-03 00:19:05,874 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-03 00:19:06,126 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 02 Feb 2026 16:19:06 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'21'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-03 00:19:06,128 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-03 00:19:06,132 - DEBUG - receive_response_body.complete
+2026-02-03 00:19:06,137 - DEBUG - response_closed.started
+2026-02-03 00:19:06,138 - DEBUG - response_closed.complete
+2026-02-03 00:19:06,140 - DEBUG - close.started
+2026-02-03 00:19:06,141 - DEBUG - close.complete
+2026-02-03 00:25:34,681 - DEBUG - connect_tcp.started host='localhost' port=11434 local_address=None timeout=None socket_options=None
+2026-02-03 00:25:36,724 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000019E758B6950>
+2026-02-03 00:25:36,726 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-03 00:25:36,728 - DEBUG - send_request_headers.complete
+2026-02-03 00:25:36,728 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-03 00:25:36,735 - DEBUG - send_request_body.complete
+2026-02-03 00:25:36,736 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-03 00:25:36,737 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Mon, 02 Feb 2026 16:25:36 GMT'), (b'Content-Length', b'337')])
+2026-02-03 00:25:36,738 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-03 00:25:36,738 - DEBUG - receive_response_body.complete
+2026-02-03 00:25:36,738 - DEBUG - response_closed.started
+2026-02-03 00:25:36,739 - DEBUG - response_closed.complete
+2026-02-03 00:25:36,740 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-03 00:25:36,755 - DEBUG - Using proactor: IocpProactor
+2026-02-03 00:25:36,916 - INFO - UI构建成功
+2026-02-03 00:25:36,916 - INFO - 应用启动成功
+2026-02-03 00:25:37,008 - DEBUG - Using proactor: IocpProactor
+2026-02-03 00:25:37,260 - DEBUG - connect_tcp.started host='checkip.amazonaws.com' port=443 local_address=None timeout=3 socket_options=None
+2026-02-03 00:25:37,272 - DEBUG - connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+2026-02-03 00:25:37,396 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000019E77ADB450>
+2026-02-03 00:25:37,396 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000019E76569520> server_hostname='checkip.amazonaws.com' timeout=3
+2026-02-03 00:25:37,473 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000019E77863CD0>
+2026-02-03 00:25:37,473 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-03 00:25:37,475 - DEBUG - send_request_headers.complete
+2026-02-03 00:25:37,476 - DEBUG - connect_tcp.started host='localhost' port=7860 local_address=None timeout=None socket_options=None
+2026-02-03 00:25:37,483 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-03 00:25:37,484 - DEBUG - send_request_body.complete
+2026-02-03 00:25:37,484 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-03 00:25:37,550 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'', [(b'Date', b'Mon, 02 Feb 2026 16:25:37 GMT'), (b'Content-Type', b'text/plain;charset=UTF-8'), (b'Content-Length', b'15'), (b'Connection', b'keep-alive'), (b'Server', b'nginx'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers')])
+2026-02-03 00:25:37,551 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-03 00:25:37,555 - DEBUG - receive_response_body.complete
+2026-02-03 00:25:37,556 - DEBUG - response_closed.started
+2026-02-03 00:25:37,564 - DEBUG - response_closed.complete
+2026-02-03 00:25:37,566 - DEBUG - close.started
+2026-02-03 00:25:37,567 - DEBUG - close.complete
+2026-02-03 00:25:37,575 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000019E778525D0>
+2026-02-03 00:25:37,580 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000019E76569250> server_hostname='api.gradio.app' timeout=3
+2026-02-03 00:25:39,201 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000019E77AE8550>
+2026-02-03 00:25:39,202 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-03 00:25:39,207 - DEBUG - send_request_headers.complete
+2026-02-03 00:25:39,214 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-03 00:25:39,219 - DEBUG - send_request_body.complete
+2026-02-03 00:25:39,225 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-03 00:25:39,454 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 02 Feb 2026 16:25:39 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'21'), (b'Connection', b'keep-alive'), (b'Server', b'nginx/1.18.0'), (b'Access-Control-Allow-Origin', b'*')])
+2026-02-03 00:25:39,455 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-03 00:25:39,457 - DEBUG - receive_response_body.complete
+2026-02-03 00:25:39,457 - DEBUG - response_closed.started
+2026-02-03 00:25:39,463 - DEBUG - response_closed.complete
+2026-02-03 00:25:39,464 - DEBUG - close.started
+2026-02-03 00:25:39,465 - DEBUG - close.complete
+2026-02-03 00:25:39,528 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000019E7567B210>
+2026-02-03 00:25:39,529 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-02-03 00:25:39,531 - DEBUG - send_request_headers.complete
+2026-02-03 00:25:39,538 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-02-03 00:25:39,538 - DEBUG - send_request_body.complete
+2026-02-03 00:25:39,539 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-02-03 00:25:39,540 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Mon, 02 Feb 2026 16:25:39 GMT'), (b'server', b'uvicorn'), (b'content-length', b'4'), (b'content-type', b'application/json')])
+2026-02-03 00:25:39,541 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-02-03 00:25:39,541 - DEBUG - receive_response_body.complete
+2026-02-03 00:25:39,542 - DEBUG - response_closed.started
+2026-02-03 00:25:39,542 - DEBUG - response_closed.complete
+2026-02-03 00:25:39,543 - DEBUG - close.started
+2026-02-03 00:25:39,543 - DEBUG - close.complete
+2026-02-03 00:25:39,935 - DEBUG - connect_tcp.started host='localhost' port=7860 local_address=None timeout=3 socket_options=None
+2026-02-03 00:25:41,959 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000019E78883310>
+2026-02-03 00:25:41,960 - DEBUG - send_request_headers.started request=<Request [b'HEAD']>
+2026-02-03 00:25:41,965 - DEBUG - send_request_headers.complete
+2026-02-03 00:25:41,972 - DEBUG - send_request_body.started request=<Request [b'HEAD']>
+2026-02-03 00:25:41,973 - DEBUG - send_request_body.complete
+2026-02-03 00:25:41,981 - DEBUG - receive_response_headers.started request=<Request [b'HEAD']>
+2026-02-03 00:25:42,002 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Mon, 02 Feb 2026 16:25:41 GMT'), (b'server', b'uvicorn'), (b'content-length', b'19617'), (b'content-type', b'text/html; charset=utf-8')])
+2026-02-03 00:25:42,003 - DEBUG - receive_response_body.started request=<Request [b'HEAD']>
+2026-02-03 00:25:42,003 - DEBUG - receive_response_body.complete
+2026-02-03 00:25:42,006 - DEBUG - response_closed.started
+2026-02-03 00:25:42,007 - DEBUG - response_closed.complete
+2026-02-03 00:25:42,016 - DEBUG - close.started
+2026-02-03 00:25:42,016 - DEBUG - close.complete
+2026-02-03 00:29:34,586 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-03 00:29:34,777 - INFO - UI构建成功
+2026-02-03 00:29:34,777 - INFO - 应用启动成功
+2026-02-03 21:28:38,339 - INFO - 日志系统初始化完成
+2026-02-03 21:28:40,835 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-03 21:28:40,835 - INFO - 健康检查线程已启动
+2026-02-03 21:28:40,838 - INFO - 发现 1 个可用模型
+2026-02-03 21:28:40,950 - CRITICAL - 应用崩溃: Textbox.__init__() got an unexpected keyword argument 'height'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 376, in main
+    ui_manager = UIManager(ollama_service, perf_monitor)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 200, in __init__
+    self.setup_ui()
+  File "E:\play\demo03\chat_interface.py", line 252, in setup_ui
+    status_display, log_box, user_input, submit_btn, clear_btn, stats_display = self.create_sidebar()
+                                                                                ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 212, in create_sidebar
+    log_box = gr.Textbox(label="系统日志", interactive=False, value="系统就绪...",
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\component_meta.py", line 167, in wrapper
+    return fn(self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+TypeError: Textbox.__init__() got an unexpected keyword argument 'height'
+2026-02-03 21:29:10,842 - INFO - 健康检查线程已停止
+2026-02-03 21:54:59,581 - INFO - 日志系统初始化完成
+2026-02-03 21:55:01,934 - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-03 21:55:01,936 - INFO - &#9989; Ollama服务连接成功: http://localhost:11434
+2026-02-03 21:55:01,937 - INFO - 健康检查线程已启动
+2026-02-03 21:55:01,944 - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2026-02-03 21:55:01,945 - INFO - 发现 1 个可用模型
+2026-02-03 21:55:02,077 - CRITICAL - 应用崩溃: TextArea.__init__() got an unexpected keyword argument 'height'
+Traceback (most recent call last):
+  File "E:\play\demo03\chat_interface.py", line 374, in main
+    ui_manager = UIManager(ollama_service, perf_monitor)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 186, in __init__
+    self.setup_ui()
+  File "E:\play\demo03\chat_interface.py", line 258, in setup_ui
+    status_display, log_box, user_input, submit_btn, clear_btn, stats_display = self.create_sidebar()
+                                                                                ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\play\demo03\chat_interface.py", line 200, in create_sidebar
+    log_box = gr.TextArea(
+              ^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\gradio\component_meta.py", line 167, in wrapper
+    return fn(self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+TypeError: TextArea.__init__() got an unexpected keyword argument 'height'
+2026-02-03 21:55:02,682 - INFO - HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+2026-02-03 21:55:03,295 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2026-02-03 21:55:31,938 - INFO - 健康检查线程已停止
